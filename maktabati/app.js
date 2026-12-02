@@ -211,4 +211,117 @@ document.addEventListener('pointerup',endDrag,true);document.addEventListener('p
 document.addEventListener('click',e=>{if(skip&&e.target.closest('.chip,.w')===skip){e.stopPropagation();e.preventDefault()}},true);
 })();
 
+/* ---------- GAMES: varied end-of-lesson games built from the lesson's own content ---------- */
+(function(){if(!document.getElementById('pages')||!$('#setOpen'))return;
+const T=e=>e?e.textContent.replace(/[✓✗]/g,'').replace(/\s+/g,' ').trim():'';
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const AR=n=>(+n).toLocaleString('ar-EG');const EN=document.body.classList.contains('en')||document.documentElement.lang==='en';
+const L=EN?{hub:'Lesson games',play:'Play',again:'Play again',more:'More games',close:'Close',tf:'Is this answer right?',yes:'Right',no:'Wrong',score:'Score',done:'Well done!',pick:'Tap the right balloon',mem:'Match each question with its answer',ord:'Put the words in order',catchh:'Catch the right ones only',chal:'Star challenge',left:'lives',time:'time'}
+:{hub:'ألعاب الدرس',play:'العب',again:'العب مرة أخرى',more:'ألعاب أخرى',close:'إغلاق',tf:'هل هذه الإجابة صحيحة؟',yes:'صح',no:'خطأ',score:'النقاط',done:'أحسنت!',pick:'افقع البالون الصحيح',mem:'طابق كل سؤال مع جوابه',ord:'رتّب الكلمات لتكوّن جملة',catchh:'التقط الصحيح فقط',chal:'تحدّي النجوم',left:'محاولات',time:'الوقت'};
+let BK=null;
+function bank(){if(BK)return BK;const qa=[],seen=new Set();
+ $$('.quiz').forEach(z=>{const p=z.previousElementSibling,q=p&&/^(P|H3|H4)$/.test(p.tagName)?T(p):'';const os=[...z.querySelectorAll('.opt')],ok=os.find(o=>o.hasAttribute('data-ok'));
+  if(!q||!ok||os.length<2||seen.has(q)||os.some(o=>o.querySelector('img')&&!T(o)))return;seen.add(q);qa.push({q,a:T(ok),w:os.filter(o=>o!==ok).map(T).filter(Boolean)})});
+ const picks=[];$$('.picks').forEach(z=>{let h='',e=z.previousElementSibling;while(e&&!h){if(/^(P|H2|H3|H4)$/.test(e.tagName))h=T(e);e=e.previousElementSibling}
+  const it=[...z.querySelectorAll('.pick')].map(x=>({t:T(x),ok:x.hasAttribute('data-ok')})).filter(x=>x.t&&x.t.length<40);if(h&&it.some(x=>x.ok)&&it.some(x=>!x.ok))picks.push({h,it})});
+ const ord=$$('.order').map(o=>(o.dataset.ans||'').split('|').filter(Boolean)).filter(w=>w.length>=3&&w.length<=8);
+ const voc=[...new Set($$('.vocab .vw').map(T))].filter(w=>{const n=(w.match(/\p{L}\p{M}*/gu)||[]).length;return n>=2&&n<=7&&!/\s/.test(w)});
+ const pp=[],ps=new Set();$$('.chip.pic,.pick,.tcard').forEach(x=>{const im=x.querySelector('img'),t=T(x);if(im&&t&&t.length<=24&&!ps.has(t)){ps.add(t);pp.push({src:im.getAttribute('src'),t})}});
+ return BK={qa,picks,ord,voc,pp}}
+function games(){const b=bank(),G=[];const short=b.qa.filter(x=>x.q.length<=48&&x.a.length<=28);
+ if(b.qa.length>=1)G.push({id:'bal',ic:'🎈',n:EN?'Balloon pop':'فرقعة البالونات',d:L.pick,run:balloons});
+ if(b.qa.length>=1)G.push({id:'tf',ic:'⚡',n:EN?'Right or wrong?':'صح أم خطأ؟',d:EN?'Answer before time runs out':'أجب قبل أن ينتهي الوقت',run:truefalse});
+ if(short.length>=3)G.push({id:'mem',ic:'🃏',n:EN?'Memory cards':'بطاقات الذاكرة',d:L.mem,run:memory});
+ if(b.picks.length)G.push({id:'cat',ic:'🧺',n:EN?'Catch it!':'سلّة الصيد',d:L.catchh,run:catcher});
+ if(b.ord.length)G.push({id:'ord',ic:'🧩',n:EN?'Sentence builder':'ركّب الجملة',d:L.ord,run:order});
+  if(b.pp.length>=3)G.push({id:'pic',ic:'🖼️',n:EN?'Picture & word':'صورة وكلمة',d:EN?'Match each picture with its word':'طابق كل صورة مع كلمتها',run:picmem});
+ if(b.voc.length>=2)G.push({id:'spell',ic:'🔤',n:EN?'Spell the word':'رتّب حروف الكلمة',d:EN?'Put the letters in order':'رتّب الحروف لتكوّن الكلمة',run:spell});
+ if(b.qa.length>=2)G.push({id:'chal',ic:'🏆',n:L.chal,d:EN?'A mixed test with 3 lives':'اختبار منوّع بثلاث محاولات',run:challenge});
+ return G}
+/* ui shell */
+document.body.insertAdjacentHTML('beforeend',`<div class="gm" id="gm" role="dialog" aria-modal="true" aria-labelledby="gmT"><div class="gbox"><div class="ghead"><b id="gmT">🎮 ${L.hub}</b><span class="gsc" id="gmS">⭐ ${AR(0)}</span><button class="gx" id="gmX" aria-label="${L.close}">✕</button></div><div class="gbody" id="gmB"></div></div></div>`);
+let TOT=0,timers=[];const clr=()=>{timers.forEach(t=>{clearTimeout(t);clearInterval(t)});timers=[]};
+const tm=(f,ms)=>{const t=setTimeout(f,ms);timers.push(t);return t};
+function addPts(n){TOT+=n;const s=$('#gmS');s.textContent='⭐ '+AR(TOT);s.classList.remove('bump');void s.offsetWidth;s.classList.add('bump')}
+const good=()=>{[659,880].forEach((f,i)=>beep(f,.15,'triangle',.12,i*.08))},bad=()=>beep(196,.25,'square',.06);
+function party(){[523,659,784,1047].forEach((f,i)=>beep(f,.25,'triangle',.12,i*.09));const s=$('#stars');if(!s)return;for(let i=0;i<40;i++){const e=document.createElement('i');e.style.cssText=`left:${Math.random()*100}%;top:${-5+Math.random()*25}%;background:${['#c2185b','#f2a33a','#1f7a8c','#2e9e5b','#f5d046'][i%5]};animation-delay:${Math.random()*.3}s`;s.appendChild(e);setTimeout(()=>e.remove(),1900)}}
+function open(){clr();$('#gm').classList.add('show');hub()}
+function close(){clr();$('#gm').classList.remove('show')}
+$('#gmX').onclick=close;$('#gm').addEventListener('click',e=>{if(e.target.id==='gm')close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#gm').classList.contains('show'))close()});
+function hub(){clr();const G=games();$('#gmB').innerHTML=`<p class="gint">${EN?'Pick a game and collect stars!':'اختر لعبة واجمع النجوم!'}</p><div class="ghub">${G.map(g=>`<button class="gcard" data-g="${g.id}"><span class="gi">${g.ic}</span><b>${g.n}</b><small>${g.d}</small><em>${(()=>{const v=+(localStorage.getItem('dh_g_'+LID+'_'+g.id)||0);return v?'⭐'.repeat(v):''})()}</em></button>`).join('')}</div>`;
+ $$('.gcard',$('#gmB')).forEach(c=>c.onclick=()=>{const g=G.find(x=>x.id===c.dataset.g);start(g)})}
+function start(g){clr();const B=$('#gmB');B.innerHTML='';const box=document.createElement('div');box.className='gplay g-'+g.id;B.appendChild(box);
+ g.run(box,(sc,mx)=>result(g,sc,mx))}
+function result(g,sc,mx){clr();const st=mx?(sc/mx>=.9?3:sc/mx>=.6?2:sc>0?1:0):1;try{const k='dh_g_'+LID+'_'+g.id;if(st>(+localStorage.getItem(k)||0))localStorage.setItem(k,st)}catch(e){}
+ if(st>=2)party();$('#gmB').innerHTML=`<div class="gres"><div class="gbig">${st>=2?'🏆':'💪'}</div><h3>${st>=2?L.done:(EN?'Nice try!':'محاولة جميلة!')}</h3><div class="grs">${[1,2,3].map(i=>`<span class="${i<=st?'on':''}" style="animation-delay:${.2*i}s">⭐</span>`).join('')}</div><p>${L.score}: ${AR(sc)} / ${AR(mx)}</p><div class="gbtns"><button class="tbtn pri" id="gAg">↻ ${L.again}</button><button class="tbtn" id="gMo">🎮 ${L.more}</button></div></div>`;
+ $('#gAg').onclick=()=>start(g);$('#gMo').onclick=hub}
+const head=(box,txt,prog)=>{box.insertAdjacentHTML('beforeend',`<div class="gtop"><div class="gprog">${prog||''}</div><div class="gq">${esc(txt)}</div></div>`)};
+/* 1) balloons */
+function balloons(box,done){const R=sh(bank().qa).slice(0,5);let i=0,sc=0;const C=['#e8590c','#1f7a8c','#c2185b','#2b8a3e','#7048e8','#f59f00'];
+ function round(){box.innerHTML='';if(i>=R.length)return done(sc,R.length);const r=R[i];let first=true;head(box,r.q,AR(i+1)+' / '+AR(R.length));
+  const sky=document.createElement('div');sky.className='sky';box.appendChild(sky);const os=sh([r.a,...r.w]);
+  os.forEach((t,k)=>{const b=document.createElement('button');b.className='bal';b.style.setProperty('--c',C[(k+i)%C.length]);b.style.left=(8+k*(84/os.length))+'%';b.style.animationDelay=(-Math.random()*3)+'s';b.style.animationDuration=(7+Math.random()*2)+'s';b.innerHTML=`<span>${esc(t)}</span>`;
+   b.onclick=()=>{if(t===r.a){b.classList.add('pop');good();if(first){sc++;addPts(1)}i++;tm(round,650)}else{first=false;b.classList.add('shake');bad();tm(()=>b.classList.remove('shake'),500)}};sky.appendChild(b)})}
+ round()}
+/* 2) true / false with timer */
+function truefalse(box,done){const Q=bank().qa;const R=sh(Q).slice(0,Math.min(6,Q.length*2)).map(r=>{const t=Math.random()<.5||!r.w.length;return{q:r.q,s:t?r.a:sh(r.w)[0],t}});
+ while(R.length<4&&Q.length){const r=sh(Q)[0];R.push({q:r.q,s:r.a,t:true})}
+ let i=0,sc=0;function round(){clr();box.innerHTML='';if(i>=R.length)return done(sc,R.length);const r=R[i];head(box,r.q,AR(i+1)+' / '+AR(R.length));
+  box.insertAdjacentHTML('beforeend',`<div class="tfs"><small>${L.tf}</small><div class="tfa">${esc(r.s)}</div></div><div class="tbar"><i></i></div><div class="tfb"><button class="tfy">✅ ${L.yes}</button><button class="tfn">❌ ${L.no}</button></div>`);
+  const bar=$('.tbar i',box);requestAnimationFrame(()=>requestAnimationFrame(()=>{bar.style.transition='width 9s linear';bar.style.width='0%'}));
+  let over=false;const fin=ok=>{if(over)return;over=true;clr();const a=$('.tfa',box);a.classList.add(ok?'ok':'no');if(ok){sc++;addPts(1);good()}else{bad();a.insertAdjacentHTML('afterend',`<div class="tfc">${r.t?'✅':'❌'} ${esc(r.t?(EN?'It was right':'كانت صحيحة'):(EN?'It was wrong':'كانت خاطئة'))}</div>`)}i++;tm(round,ok?700:1500)};
+  $('.tfy',box).onclick=()=>fin(r.t);$('.tfn',box).onclick=()=>fin(!r.t);tm(()=>fin(false),9000)}
+ round()}
+/* 3) memory match */
+function memory(box,done){const P=sh(bank().qa.filter(x=>x.q.length<=48&&x.a.length<=28)).slice(0,4);let cards=sh(P.flatMap((p,k)=>[{k,t:p.q,c:'q'},{k,t:p.a,c:'a'}]));
+ head(box,L.mem,'');const g=document.createElement('div');g.className='mem';box.appendChild(g);let open=[],found=0,moves=0,lock=false;
+ cards.forEach(c=>{const b=document.createElement('button');b.className='mc '+c.c;b.innerHTML=`<span class="back">${c.c==='q'?'❓':'💡'}</span><span class="face">${esc(c.t)}</span>`;
+  b.onclick=()=>{if(lock||b.classList.contains('up'))return;b.classList.add('up');rustle&&rustle();open.push([b,c]);if(open.length<2)return;moves++;lock=true;const[[b1,c1],[b2,c2]]=open;open=[];
+   if(c1.k===c2.k&&c1.c!==c2.c){tm(()=>{b1.classList.add('got');b2.classList.add('got');good();addPts(1);found++;lock=false;if(found===P.length)tm(()=>done(Math.max(1,P.length*2-Math.max(0,moves-P.length)),P.length*2),700)},350)}
+   else tm(()=>{b1.classList.remove('up');b2.classList.remove('up');lock=false},950)};g.appendChild(b)})}
+/* 4) catcher */
+function catcher(box,done){const pk=sh(bank().picks)[0];const items=pk.it;const need=items.filter(x=>x.ok).length;let got=0,miss=0,sc=0,n=0;
+ head(box,pk.h,'');box.insertAdjacentHTML('beforeend',`<div class="chint">🧺 ${L.catchh} · <b class="cg">${AR(0)}</b> / ${AR(need)}</div><div class="field"></div>`);const f=$('.field',box);const caught=new Set();
+ function drop(){if(got>=need)return;const pool=items.filter(x=>!x.ok||!caught.has(x.t));const it=pool[Math.random()*pool.length|0];const d=document.createElement('button');d.className='fall';d.textContent=it.t;d.style.left=(5+Math.random()*70)+'%';d.style.animationDuration=(5.5+Math.random()*1.5)+'s';
+  d.onclick=()=>{if(d.dataset.x)return;d.dataset.x=1;if(it.ok&&!caught.has(it.t)){caught.add(it.t);got++;sc++;addPts(1);good();d.classList.add('yes');$('.cg',box).textContent=AR(got);if(got>=need)tm(()=>done(Math.max(0,sc-miss),need),800)}else if(!it.ok){miss++;bad();d.classList.add('nope')}else d.classList.add('yes');tm(()=>d.remove(),400)};
+  d.addEventListener('animationend',()=>d.remove());f.appendChild(d);n++;tm(drop,1100)}
+ drop()}
+/* 5) sentence builder */
+function order(box,done){const R=sh(bank().ord).slice(0,3);let i=0,sc=0;
+ function round(){box.innerHTML='';if(i>=R.length)return done(sc,R.length);const w=R[i];let pos=0,first=true;head(box,L.ord,AR(i+1)+' / '+AR(R.length));
+  box.insertAdjacentHTML('beforeend',`<div class="sline"></div><div class="sbank"></div>`);const line=$('.sline',box),bk=$('.sbank',box);
+  sh(w.map((t,k)=>({t,k}))).forEach(o=>{const b=document.createElement('button');b.className='sw';b.textContent=o.t;b.onclick=()=>{if(o.t===w[pos]){pos++;b.classList.add('used');line.insertAdjacentHTML('beforeend',`<span>${esc(o.t)}</span>`);good();if(pos===w.length){if(first){sc++;addPts(1)}line.classList.add('ok');i++;tm(round,1000)}}else{first=false;bad();b.classList.add('shake');tm(()=>b.classList.remove('shake'),500)}};bk.appendChild(b)})}
+ round()}
+/* 7) picture & word memory */
+function picmem(box,done){const P=sh(bank().pp).slice(0,4);const cards=sh(P.flatMap((p,k)=>[{k,c:'q',h:`<img src="${esc(p.src)}" alt="">`},{k,c:'a',h:esc(p.t)}]));
+ head(box,EN?'Match each picture with its word':'طابق كل صورة مع كلمتها','');const g=document.createElement('div');g.className='mem pm';box.appendChild(g);let op=[],found=0,moves=0,lock=false;
+ cards.forEach(c=>{const b=document.createElement('button');b.className='mc '+c.c;b.innerHTML=`<span class="back">${c.c==='q'?'🖼️':'🔤'}</span><span class="face">${c.h}</span>`;
+  b.onclick=()=>{if(lock||b.classList.contains('up'))return;b.classList.add('up');op.push([b,c]);if(op.length<2)return;moves++;lock=true;const[[b1,c1],[b2,c2]]=op;op=[];
+   if(c1.k===c2.k&&c1.c!==c2.c){tm(()=>{b1.classList.add('got');b2.classList.add('got');good();addPts(1);found++;lock=false;if(found===P.length)tm(()=>done(Math.max(1,P.length*2-Math.max(0,moves-P.length)),P.length*2),700)},350)}
+   else tm(()=>{b1.classList.remove('up');b2.classList.remove('up');lock=false},950)};g.appendChild(b)})}
+/* 8) spell the word */
+function spell(box,done){const R=sh(bank().voc).slice(0,4);let i=0,sc=0;
+ function round(){box.innerHTML='';if(i>=R.length)return done(sc,R.length);const w=R[i],ls=w.match(/\p{L}\p{M}*/gu);let pos=0,first=true;
+  head(box,EN?'Put the letters in order':'رتّب الحروف لتكوّن الكلمة',AR(i+1)+' / '+AR(R.length));
+  box.insertAdjacentHTML('beforeend',`<div class="sline sp" dir="${/[a-z]/i.test(w)?'ltr':'rtl'}">${ls.map(()=>'<i>_</i>').join('')}</div><div class="sbank"></div><div class="sphint">💡 ${EN?'Hint':'تلميح'}: <b>${esc(ls[0])}</b>…</div>`);const line=$('.sline',box),bk=$('.sbank',box);
+  let order=sh(ls.map((t,k)=>({t,k})));if(ls.length>1&&order.every((o,k)=>o.k===k))order=order.reverse();
+  order.forEach(o=>{const b=document.createElement('button');b.className='sw lt';b.textContent=o.t;b.onclick=()=>{if(o.t===ls[pos]){line.children[pos].textContent=o.t;line.children[pos].classList.add('on');pos++;b.classList.add('used');good();if(pos===ls.length){if(first){sc++;addPts(1)}line.classList.add('ok');line.insertAdjacentHTML('afterend',`<div class="spw">${esc(w)}</div>`);i++;tm(round,1300)}}else{first=false;bad();b.classList.add('shake');tm(()=>b.classList.remove('shake'),500)}};bk.appendChild(b)})}
+ round()}
+/* 6) star challenge: mixed MCQ / true-false / missing-answer, 3 lives */
+function challenge(box,done){const Q=sh(bank().qa).slice(0,8);let i=0,sc=0,lives=3;const kinds=['mcq','tf','mcq','gap'];
+ function hearts(){return '❤️'.repeat(lives)+'🤍'.repeat(3-lives)}
+ function round(){box.innerHTML='';if(i>=Q.length||lives<=0)return done(sc,Q.length);const r=Q[i],k=kinds[i%kinds.length];
+  box.insertAdjacentHTML('beforeend',`<div class="chh"><span>${hearts()}</span><span>${AR(i+1)} / ${AR(Q.length)}</span></div>`);head(box,r.q,'');
+  const res=ok=>{if(ok){sc++;addPts(2);good()}else{lives--;bad();$('.chh span',box).textContent=hearts()}box.querySelectorAll('button').forEach(b=>b.disabled=true);i++;tm(round,ok?800:1600)};
+  if(k==='tf'&&r.w.length){const t=Math.random()<.5,s=t?r.a:sh(r.w)[0];box.insertAdjacentHTML('beforeend',`<div class="tfs"><small>${L.tf}</small><div class="tfa">${esc(s)}</div></div><div class="tfb"><button class="tfy">✅ ${L.yes}</button><button class="tfn">❌ ${L.no}</button></div>`);
+   $('.tfy',box).onclick=()=>{$('.tfa',box).classList.add(t?'ok':'no');res(t)};$('.tfn',box).onclick=()=>{$('.tfa',box).classList.add(!t?'ok':'no');res(!t)};return}
+  const os=sh([r.a,...r.w]);box.insertAdjacentHTML('beforeend',(k==='gap'?`<div class="gap">${EN?'Choose the missing answer':'اختر الجواب المناسب للفراغ'}: <b>…</b></div>`:'')+`<div class="cops">${os.map(t=>`<button class="cop">${esc(t)}</button>`).join('')}</div>`);
+  $$('.cop',box).forEach(b=>b.onclick=()=>{const ok=b.textContent===r.a;b.classList.add(ok?'ok':'no');if(!ok)$$('.cop',box).find(x=>x.textContent===r.a).classList.add('ok');if(k==='gap'){const g=$('.gap b',box);g.textContent=r.a}res(ok)})}
+ round()}
+/* entry points: toolbar button + reward screen */
+if(games().length){$('#setOpen').insertAdjacentHTML('beforebegin',`<button class="tbtn gmb" id="gmOpen" aria-label="${L.hub}">🎮<span class="lb">${L.hub}</span></button>`);$('#gmOpen').onclick=open;
+ new MutationObserver(()=>{const rc=$('#reward .rb');if(rc&&!$('#rGames')){rc.insertAdjacentHTML('afterbegin',`<button class="tbtn pri gpl" id="rGames">🎮 ${L.hub}</button>`);$('#rGames').onclick=()=>{$('#reward').classList.remove('show');open()}}}).observe($('#reward')||document.body,{childList:true,subtree:true});
+ window.openGames=open}
+})();
 }
