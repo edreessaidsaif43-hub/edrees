@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الكتاب</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+<template id="pages"></template>
+<div class="zoomv" id="zoom" role="dialog" aria-modal="true" aria-label="تكبير الصفحة"><div class="zbar"><button class="btn mag" id="zClose">إغلاق</button><button class="btn" id="zBig">تكبير ×٢</button></div><img id="zImg" alt=""></div>
+<script src="catalog.js"></script>
+<script>{
+const K=window.CATALOG,esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),ar=x=>x.toLocaleString('ar-EG');
+const id=decodeURIComponent((location.hash||'#').slice(1));const b=K.scanById(id)||K.scanList('g1-science-t1')[0];
+const m=b.key.match(/^g(\d+)-([a-z]+)-t(\d)$/),G=K.grades[+m[1]-1],nm=K.subjectName(m[2],+m[1]);
+document.title=b.t;
+window.CRUMBS=[['grade.html#g'+m[1],G.name],['subject.html#'+b.key,nm+' – '+(m[3]==='1'?'الفصل الأول':'الفصل الثاني')],['',b.t]];
+window.DL=b.base+'files/downloads/'+encodeURIComponent(b.id)+'.pdf';window.DLEXT=1;window.DLLABEL='تحميل PDF';
+const P=[];for(let i=1;i<=b.n;i++){P.push('<section class="scan"'+(i===1?' data-title="الغلاف"':i%10===0?' data-title="'+ar(i)+'"':i===b.n?' data-title="الأخير"':'')+'><img data-src="'+esc(b.base)+'files/mobile/'+i+'.jpg" alt="صفحة '+ar(i)+' من '+esc(b.t)+'"></section>')}
+document.getElementById('pages').innerHTML=P.join('');
+const Z=document.getElementById('zoom'),ZI=document.getElementById('zImg');
+document.addEventListener('dblclick',e=>{const im=e.target.closest('.scan img');if(!im||!im.src)return;ZI.src=im.src;ZI.alt=im.alt;Z.classList.add('open');Z.classList.remove('big')});
+document.getElementById('zClose').onclick=()=>Z.classList.remove('open');
+document.getElementById('zBig').onclick=()=>Z.classList.toggle('big');
+addEventListener('keydown',e=>{if(e.key==='Escape')Z.classList.remove('open')});
+addEventListener('hashchange',()=>location.reload());
+}</script>
+<script src="app.js"></script>
+<script>{const t=document.getElementById('toc');t.insertAdjacentHTML('afterbegin','<span class="lbl2" style="align-self:center">انقر مرتين على الصفحة لتكبيرها</span>')}</script>
+</body></html>

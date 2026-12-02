@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<title>مكتبتي التفاعلية</title></head>
+<body>
+<header class="top"></header>
+<main class="lib">
+ <div class="hero"><h1>مكتبتي التفاعلية</h1>
+ <p>اختر صفّك، وافتح كتابك، وتعلّم بالصور والأصوات والأنشطة. كتب المنهج العُماني من الصف الأول إلى الثاني عشر.</p></div>
+ <div id="cont"></div>
+ <h2 class="cycle">دروس جاهزة الآن <span id="rc"></span></h2>
+ <div class="cards" id="readyL"></div>
+ <div id="cycles"></div>
+</main>
+<script src="catalog.js"></script>
+<script>{
+const K=window.CATALOG,esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),ar=x=>x.toLocaleString('ar-EG');
+const ls=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+const prog=h=>{const id=h.split('/').pop().replace('.html','');let d=[];try{d=JSON.parse(ls('dh_p_'+id)||'[]')}catch(e){}const t=+(ls('dh_pt_'+id)||0);return t?[d.length,t]:null};
+const pbar=p=>p?'<span class="mini"><i style="width:'+Math.round(p[0]/p[1]*100)+'%"></i></span><small>'+(p[0]===p[1]?'مكتمل':'أنجزت '+ar(p[0])+' من '+ar(p[1]))+'</small>':'<small>لم تبدأ بعد</small>';
+const R=K.ready();document.getElementById('rc').textContent=ar(R.length)+' دروس';
+document.getElementById('readyL').innerHTML=R.map(l=>'<article class="card" style="--c:'+K.S[l.s].c+'"><a href="'+esc(l.href)+'"><img src="'+esc(l.img)+'" alt="" loading="lazy"></a><div class="cb"><span class="meta">'+K.icon(l.s,'ic')+esc(K.grades[l.g-1].name)+'، '+esc(K.subjectName(l.s,l.g))+'</span><h3><a href="'+esc(l.href)+'">'+esc(l.t)+'</a></h3><div class="pg-p">'+pbar(prog(l.href))+'</div><div class="row" style="justify-content:flex-start"><a class="btn mag" href="'+esc(l.href)+'">افتح الدرس</a><a class="btn ora" href="'+esc(l.href.replace(/^(?:g\d+\/)?((g\d+)-([a-z]+)-[\w-]+)\.html$/,'offline/$2/$3/$1-offline.html'))+'" download="'+esc(l.t)+'.html">تحميل HTML</a></div></div></article>').join('');
+let last=null;try{last=JSON.parse(ls('dh_last')||'null')}catch(e){}
+const L=last&&R.find(l=>l.href===last.u);
+if(L){const p=prog(L.href);document.getElementById('cont').innerHTML='<a class="cont" href="'+esc(L.href)+'"><img src="'+esc(L.img)+'" alt=""><span><small>تابع من حيث توقفت</small><b>'+esc(L.t)+'</b>'+pbar(p)+'</span><span class="go">متابعة ←</span></a>'}
+const ready=g=>R.filter(l=>l.g===g).length;const nsc=g=>Object.keys(K.scans).filter(k=>k.startsWith('g'+g+'-')).reduce((a,k)=>a+K.scans[k].length,0);
+const COL=['#1f7a8c','#c2185b','#e67700','#2b8a3e','#3b5bdb','#9c36b5','#0c8599','#a61e4d','#5f3dc4','#d9480f','#1864ab','#795548'];
+const groups=[...new Set(K.grades.map(g=>g.cycle))];
+document.getElementById('cycles').innerHTML=groups.map(c=>{const gs=K.grades.filter(g=>g.cycle===c);
+ return '<h2 class="cycle">'+esc(c)+' <span>الصفوف '+ar(gs[0].g)+'–'+ar(gs[gs.length-1].g)+'</span></h2><div class="shelf">'+gs.map(g=>{const r=ready(g.g),sc=nsc(g.g);
+  return '<a class="bk'+(r||sc?'':' soon')+'" href="grade.html#g'+g.g+'" style="--c:'+COL[g.g-1]+'"><span class="sp"></span><span class="fc">'+(r||sc?'<span class="rib" title="فيه كتب جاهزة"></span>':'')+'<em>'+esc(g.name)+'</em><b>'+ar(g.g)+'</b><small>'+ar(g.subjects.length)+(g.subjects.length>10?' مادة':' مواد')+(r||sc?'<br>'+(sc?ar(sc)+' كتابًا':'')+(r&&sc?' · ':'')+(r?ar(r)+' درسًا':''):'<br>قريبًا')+'</small></span></a>'}).join('')+'</div>'}).join('');
+}</script>
+<script src="app.js"></script>
+</body></html>

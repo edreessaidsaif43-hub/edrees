@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<title>كتب الصف</title></head>
+<body>
+<header class="top"></header>
+<main class="lib">
+ <div class="hero"><h1 id="gt">الصف</h1><p id="gs"></p></div>
+ <nav class="gchips" id="gch" aria-label="الصفوف"></nav>
+ <div id="terms"></div>
+</main>
+<script src="catalog.js"></script>
+<script>{
+const K=window.CATALOG,esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const n=Math.min(12,Math.max(1,parseInt((location.hash.match(/^#g(\d+)/)||[0,1])[1])));const G=K.grades[n-1];
+document.title=G.name;document.getElementById('gt').textContent=G.name;
+document.getElementById('gs').textContent=G.cycle+'، '+G.subjects.length.toLocaleString('ar-EG')+(G.subjects.length>10?' مادة دراسية':' مواد دراسية')+'. اختر الكتاب لتفتحه.';
+window.CRUMBS=[['',G.name]];
+document.getElementById('gch').innerHTML=K.grades.map(g=>'<a href="#g'+g.g+'"'+(g.g===n?' aria-current="page"':'')+'>'+g.g.toLocaleString('ar-EG')+'</a>').join('');
+const ar=x=>x.toLocaleString('ar-EG');
+document.getElementById('terms').innerHTML=[1,2].map(t=>{
+ const items=G.subjects.map(s=>{const b=K.books['g'+n+'-'+s+'-t'+t];const sc=K.scanList('g'+n+'-'+s+'-t'+t).length;return{s,b,sc,r:(b?b.units.flatMap(u=>u.lessons).filter(l=>l.href).length:0)}});
+ const rd=items.filter(x=>x.r||x.sc),sn=items.filter(x=>!x.r&&!x.sc);
+ return '<section class="term"><h2 class="cycle">'+K.TERMS[t-1]+' <span>'+(rd.length?ar(rd.length)+' كتاب جاهز':'لا توجد كتب جاهزة بعد')+'</span></h2>'+
+ (rd.length?'<div class="shelf">'+rd.map(({s,b,r,sc})=>{const S=K.S[s];return (()=>{const cv=K.cover('g'+n+'-'+s+'-t'+t);return '<a class="bk'+(cv?' hasc':'')+'" href="subject.html#g'+n+'-'+s+'-t'+t+'" style="--c:'+S.c+(cv?';--cv:url(&quot;'+cv+'&quot;)':'')+'"><span class="sp"></span><span class="fc">'})()+'<span class="rib"></span><span class="gl">'+K.icon(s,'gi')+'</span><em>'+esc(K.subjectName(s,n))+'</em><small>'+(b?esc(b.title)+'<br>':'')+(r?ar(r)+' دروس تفاعلية':'')+(r&&sc?' · ':'')+(sc?ar(sc)+(sc>1?' كتب':' كتاب'):'')+'</small></span></a>'}).join('')+'</div>':'')+
+ '<div class="soonrow"><span class="lbl2">قريبًا</span>'+sn.map(({s})=>{const S=K.S[s];return '<span class="spine" style="--c:'+S.c+'" title="'+esc(K.subjectName(s,n))+' — قريبًا">'+K.icon(s,'si')+'<span>'+esc(K.subjectName(s,n))+'</span></span>'}).join('')+'</div></section>'}).join('');
+addEventListener('hashchange',()=>location.reload());
+}</script>
+<script src="app.js"></script>
+</body></html>

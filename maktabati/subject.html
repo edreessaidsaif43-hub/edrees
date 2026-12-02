@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<title>كتاب المادة</title></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+<template id="pages"></template>
+<script src="catalog.js"></script>
+<script>{
+const K=window.CATALOG,esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const m=location.hash.match(/^#g(\d+)-([a-z]+)(?:-t([12]))?/)||[0,'1','islamic','1'];const t=+(m[3]||1);const n=Math.min(12,Math.max(1,+m[1]));const G=K.grades[n-1];
+const sid=G.subjects.includes(m[2])?m[2]:G.subjects[0],S=K.S[sid],nm=K.subjectName(sid,n),b=K.books['g'+n+'-'+sid+'-t'+t],TN=K.TERMS[t-1];
+document.title=nm+' – '+G.name;window.CRUMBS=[['grade.html#g'+n,G.name],['',nm+' – '+(t===1?'الفصل الأول':'الفصل الثاني')]];
+const ar=x=>x.toLocaleString('ar-EG');
+const bg='background:linear-gradient(160deg,'+S.c+',color-mix(in srgb,'+S.c+' 62%,#000))';
+let P=[];const SC=K.scanList('g'+n+'-'+sid+'-t'+t);
+const scanPage='<section data-title="كتب الوزارة"><div class="pgin"><h2>كُتُبُ الْوِزارَةِ</h2><p style="font-size:.8em">الكتاب كما صدر من وزارة التعليم، تقلّب صفحاته وتكبّرها، أو تحمّله PDF.</p><div class="shelfbooks">'+SC.map(x=>'<a class="mbook" href="book.html#'+encodeURIComponent(x.id)+'"><img src="'+esc(x.base)+'files/mobile/1.jpg" alt="" loading="lazy"><b>'+esc(x.t)+'</b><small>'+ar(x.n)+' صفحة</small></a>').join('')+'</div></div></section>';
+P.push('<section class="cover" data-title="الغلاف" style="'+bg+'"><div class="orn"></div><div class="pgin"><span class="kicker">'+esc(G.name)+'</span><h1>'+esc(b?b.title:nm)+'</h1><p style="margin:0">'+(b?esc(nm)+'، ':'')+TN+'</p>'+(K.cover('g'+n+'-'+sid+'-t'+t)?'<img class="offcover" src="'+K.cover('g'+n+'-'+sid+'-t'+t)+'" alt="الغلاف الرسمي للكتاب">':'<span class="bigl">'+K.icon(sid,'bi')+'</span>')+'<p style="margin:0">اِقْلِبِ الصَّفْحَةَ</p></div></section>');
+if(b){
+ P.push('<section data-title="المحتويات"><div class="pgin"><h2>المحتويات</h2>'+b.units.map(u=>'<h3>'+esc(u.title)+'</h3>'+u.lessons.map((l,i)=>'<div class="lessonrow"><span>'+ar(i+1)+'. '+(l.href?'<a href="'+esc(l.href)+'">'+esc(l.t)+'</a>':esc(l.t))+'</span>'+(l.href?(()=>{let d=[],tt=0;try{d=JSON.parse(localStorage.getItem('dh_p_'+l.href.split('/').pop().replace('.html',''))||'[]');tt=+(localStorage.getItem('dh_pt_'+l.href.split('/').pop().replace('.html',''))||0)}catch(e){}return tt&&d.length===tt?'<span class="tag ok">✓ مكتمل</span>':tt?'<span class="tag ok">'+ar(d.length)+'/'+ar(tt)+'</span>':'<span class="tag ok">جاهز</span>'})():'<span class="tag">قريبًا</span>')+'</div>').join('')).join('')+'</div></section>');
+ if(SC.length)P.push(scanPage);
+ b.units.forEach(u=>u.lessons.forEach((l,i)=>{if(!l.href)return;
+  P.push('<section data-title="'+esc(l.t)+'"><div class="pgin"><div class="tab"><b>الدَّرْسُ<br>'+ar(i+1)+'</b><span>'+esc(l.t)+'</span></div>'+(l.img?'<img src="'+esc(l.img)+'" alt="">':'')+'<p class="src" style="margin-top:.4em">'+esc(u.title)+'</p><ul>'+(l.goals||[]).map(g=>'<li>'+esc(g)+'</li>').join('')+'</ul><p class="row"><a class="btn mag" href="'+esc(l.href)+'">افتح الدرس</a><a class="btn ora" href="'+esc(l.href.replace(/^(?:g\d+\/)?((g\d+)-([a-z]+)-[\w-]+)\.html$/,'offline/$2/$3/$1-offline.html'))+'" download="'+esc(l.t)+'.html">تحميل الدرس HTML</a>'+(l.extra?'<a class="btn" href="'+esc(l.extra.href)+'">'+esc(l.extra.label)+'</a>':'<span class="tbtn-slot" aria-hidden="true"></span>')+'</p></div></section>')}));
+}else if(SC.length){
+ P.push(scanPage);
+ P.push('<section data-title="الدروس التفاعلية"><div class="pgin"><h2>الدُّروسُ التَّفاعُلِيَّةُ</h2><div class="box">تُجهَّز دروس هذا الكتاب الآن لتصير تفاعلية بالصور والأصوات والأنشطة.</div><div class="box ora">إلى أن تكتمل، افتح كتب الوزارة في الصفحة المقابلة.</div></div></section>');
+}else{
+ P.push('<section data-title="قيد الإعداد"><div class="pgin"><h2>قَريبًا</h2><div class="box">كتاب <b>'+esc(nm)+'</b> '+esc(G.name.replace('الصف','للصف'))+'، '+TN+'، يُجهَّز الآن ليصير كتابًا تفاعليًا.</div><div class="box ora">ستجد فيه صور الكتاب، وأصواتًا تقرأ لك النصوص، وأنشطة تحلّها وتعرف نتيجتها فورًا.</div><p style="text-align:center"><a class="btn" href="grade.html#g'+n+'">العودة إلى كتب الصف</a></p></div></section>');
+}
+P.push('<section class="cover backc" data-title="الغلاف الخلفي" style="'+bg+'"><div class="orn"></div><div class="pgin"><h1>'+esc(nm)+'</h1><p>'+esc(G.name)+'</p><a class="btn ora" href="grade.html#g'+n+'">كتب '+esc(G.name)+'</a></div></section>');
+document.getElementById('pages').innerHTML=P.join('');
+addEventListener('hashchange',()=>location.reload());
+}</script>
+<script src="app.js"></script>
+</body></html>
