@@ -207,6 +207,16 @@
   ],
   "redirects": [
     {
+      "source": "/maktabati",
+      "destination": "https://maktabati-five.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/maktabati/:path*",
+      "destination": "https://maktabati-five.vercel.app/:path*",
+      "permanent": false
+    },
+    {
       "source": "/img",
       "destination": "/img/index.html",
       "permanent": false
@@ -223,14 +233,6 @@
     }
   ],
   "rewrites": [
-    {
-      "source": "/maktabati",
-      "destination": "https://maktabati-five.vercel.app/"
-    },
-    {
-      "source": "/maktabati/:path*",
-      "destination": "https://maktabati-five.vercel.app/:path*"
-    },
     {
       "source": "/api/:path*",
       "destination": "/api/:path*"
