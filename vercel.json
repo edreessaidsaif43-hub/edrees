@@ -1,6 +1,7 @@
 {
   "version": 2,
   "buildCommand": "sh scripts/build-maktabati.sh",
+  "outputDirectory": "public",
   "functions": {
     "api/edu.js": {
       "maxDuration": 60
