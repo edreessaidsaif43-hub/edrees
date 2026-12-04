@@ -3046,3 +3046,9 @@ button{font:inherit;cursor:pointer}
 /*</G4SC>*/
 
 .portal-library-page > .top{top:var(--portal-nav-height,64px)}
+
+/* full screen: book only */
+body.bookfs header.top,body.bookfs #toc,body.bookfs .crumbs,body.bookfs .portal-nav,body.bookfs .ej-nav{display:none!important}
+body.bookfs{overflow:hidden}
+body.bookfs main.stage{padding-top:6px!important;margin-top:0!important}
+body.bookfs #bFull{background:#c2185b;color:#fff}

@@ -17,8 +17,8 @@ const top=$('header.top');
 const crumbs=[['index.html','المكتبة'],...(window.CRUMBS||[])];
 top.innerHTML=`<a class="brand" href="${B}index.html">${LOGO}<span>مكتبتي التفاعلية<small>المناهج العُمانية · الصفوف ١–١٢</small></span></a>
 <nav class="nav crumbs" aria-label="مسار التصفح">${crumbs.map(([h,t],i)=>i===crumbs.length-1?`<a class="c cur" aria-current="page">${esc(t)}</a>`:`<a class="c${i===crumbs.length-2?' par':''}" href="${B}${h}">${esc(t)}</a><i>›</i>`).join('')}
-${window.DL?`<a class="tbtn dl" href="${esc(window.DL)}" ${window.DLEXT?'target="_blank" rel="noopener"':`download="${esc(window.DLNAME||'درس.html')}"`}>${ICON.dl}<span class="lb">${esc(window.DLLABEL||'تحميل الدرس')}</span></a>`:''}
-${window.DL?(window.EXTRA?`<a class="tbtn extra" href="${esc(window.EXTRA.href)}">${esc(window.EXTRA.label)}</a>`:'<span class="tbtn-slot" aria-hidden="true"></span>'):''}
+${window.DL&&window.SHOWDL?`<a class="tbtn dl" href="${esc(window.DL)}" ${window.DLEXT?'target="_blank" rel="noopener"':`download="${esc(window.DLNAME||'درس.html')}"`}>${ICON.dl}<span class="lb">${esc(window.DLLABEL||'تحميل الدرس')}</span></a>`:''}
+${window.DL&&window.SHOWDL?(window.EXTRA?`<a class="tbtn extra" href="${esc(window.EXTRA.href)}">${esc(window.EXTRA.label)}</a>`:'<span class="tbtn-slot" aria-hidden="true"></span>'):''}
 <button class="tbtn" id="setOpen" aria-label="إعدادات الصوت">${ICON.gear}<span class="lb">الأصوات</span></button></nav>`;
 document.body.insertAdjacentHTML('beforeend',`
 <div class="modal" id="setM" role="dialog" aria-modal="true" aria-labelledby="setT"><div class="sheet">
@@ -97,8 +97,8 @@ if(tpl){
  const pages=[...tpl.content.children].filter(e=>e.tagName==='SECTION');let leaves=[],t=0,mode='',pw=0,ph=0;
  const ctrl=$('#ctrl'),toc=$('#toc');
  ctrl.innerHTML=(PROG.total?`<span class="prog" id="prog" title="الأنشطة المنجزة"></span>`:'')+`<button class="fl" id="bPrev" aria-label="الصفحة السابقة">${ICON.prev}</button><span class="pageinfo" id="pInfo"></span><button class="fl" id="bNext" aria-label="الصفحة التالية">${ICON.next}</button><button class="fl sm" id="bFull" aria-label="ملء الشاشة" title="ملء الشاشة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>`;
- $('#bFull').onclick=()=>{const d=document;try{if(d.fullscreenElement)d.exitFullscreen();else d.documentElement.requestFullscreen().catch(()=>toast('ملء الشاشة غير متاح هنا'))}catch(e){toast('ملء الشاشة غير متاح هنا')}};
- addEventListener('fullscreenchange',()=>setTimeout(()=>{mode='';build()},150));
+ $('#bFull').onclick=()=>{const d=document,B=d.body,on=!B.classList.contains('bookfs');B.classList.toggle('bookfs',on);try{if(on){const r=d.documentElement.requestFullscreen||d.documentElement.webkitRequestFullscreen;if(r){const p=r.call(d.documentElement);if(p&&p.catch)p.catch(()=>{})}}else if(d.fullscreenElement||d.webkitFullscreenElement){(d.exitFullscreen||d.webkitExitFullscreen).call(d)}}catch(e){}mode='';setTimeout(build,60)};
+ const fsc=()=>{if(!(document.fullscreenElement||document.webkitFullscreenElement))document.body.classList.remove('bookfs');setTimeout(()=>{mode='';build()},150)};addEventListener('fullscreenchange',fsc);addEventListener('webkitfullscreenchange',fsc);
  toc.innerHTML=pages.map((p,i)=>p.dataset.title?`<button data-go="${i}">${p.dataset.title}</button>`:'').join('');setTimeout(()=>{try{size()}catch(e){}},350);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{try{size()}catch(e){}});
  function face(i,side){const f=document.createElement('div');f.className='face '+side;const p=pages[i];
   if(p){const c=p.cloneNode(true);c.classList.add('pg');f.appendChild(c);if(p.classList.contains('cover'))f.classList.add('cover');if(p.classList.contains('backc'))f.classList.add('backc');
@@ -343,7 +343,7 @@ function challenge(box,done){const Q=sh(bank().qa).slice(0,8);let i=0,sc=0,lives
   $$('.cop',box).forEach(b=>b.onclick=()=>{const ok=b.textContent===r.a;b.classList.add(ok?'ok':'no');if(!ok)$$('.cop',box).find(x=>x.textContent===r.a).classList.add('ok');if(k==='gap'){const g=$('.gap b',box);g.textContent=r.a}res(ok,b)})}
  round()}
 /* entry points: toolbar button + reward screen */
-if(games().length){$('#setOpen').insertAdjacentHTML('beforebegin',`<button class="tbtn gmb" id="gmOpen" aria-label="${L.hub}">🎮<span class="lb">${L.hub}</span></button>`);$('#gmOpen').onclick=open;
+if(games().length){
  new MutationObserver(()=>{const rc=$('#reward .rb');if(rc&&!$('#rGames')){rc.insertAdjacentHTML('afterbegin',`<button class="tbtn pri gpl" id="rGames">🎮 ${L.hub}</button>`);$('#rGames').onclick=()=>{$('#reward').classList.remove('show');open()}}}).observe($('#reward')||document.body,{childList:true,subtree:true});
  window.openGames=open;window.playGame=id=>{const g=games().find(x=>x.id===id)||games()[0];$('#gm').classList.add('show');start(g)}}
 })();
