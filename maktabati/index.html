@@ -11,8 +11,6 @@
  <div class="hero"><h1>مكتبتي التفاعلية</h1>
  <p>اختر صفّك، وافتح كتابك، وتعلّم بالصور والأصوات والأنشطة. كتب المنهج العُماني من الصف الأول إلى الثاني عشر.</p></div>
  <div id="cont"></div>
- <h2 class="cycle">دروس جاهزة الآن <span id="rc"></span></h2>
- <div class="cards" id="readyL"></div>
  <div id="cycles"></div>
 </main>
 <script src="catalog.js"></script>
@@ -21,8 +19,7 @@ const K=window.CATALOG,esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':
 const ls=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 const prog=h=>{const id=h.split('/').pop().replace('.html','');let d=[];try{d=JSON.parse(ls('dh_p_'+id)||'[]')}catch(e){}const t=+(ls('dh_pt_'+id)||0);return t?[d.length,t]:null};
 const pbar=p=>p?'<span class="mini"><i style="width:'+Math.round(p[0]/p[1]*100)+'%"></i></span><small>'+(p[0]===p[1]?'مكتمل':'أنجزت '+ar(p[0])+' من '+ar(p[1]))+'</small>':'<small>لم تبدأ بعد</small>';
-const R=K.ready();document.getElementById('rc').textContent=ar(R.length)+' دروس';
-document.getElementById('readyL').innerHTML=R.map(l=>'<article class="card" style="--c:'+K.S[l.s].c+'"><a href="'+esc(l.href)+'"><img src="'+esc(l.img)+'" alt="" loading="lazy"></a><div class="cb"><span class="meta">'+K.icon(l.s,'ic')+esc(K.grades[l.g-1].name)+'، '+esc(K.subjectName(l.s,l.g))+'</span><h3><a href="'+esc(l.href)+'">'+esc(l.t)+'</a></h3><div class="pg-p">'+pbar(prog(l.href))+'</div><div class="row" style="justify-content:flex-start"><a class="btn mag" href="'+esc(l.href)+'">افتح الدرس</a><a class="btn ora" href="'+esc(l.href.replace(/^(?:g\d+\/)?((g\d+)-([a-z]+)-[\w-]+)\.html$/,'offline/$2/$3/$1-offline.html'))+'" download="'+esc(l.t)+'.html">تحميل HTML</a></div></div></article>').join('');
+const R=K.ready();
 let last=null;try{last=JSON.parse(ls('dh_last')||'null')}catch(e){}
 const L=last&&R.find(l=>l.href===last.u);
 if(L){const p=prog(L.href);document.getElementById('cont').innerHTML='<a class="cont" href="'+esc(L.href)+'"><img src="'+esc(L.img)+'" alt=""><span><small>تابع من حيث توقفت</small><b>'+esc(L.t)+'</b>'+pbar(p)+'</span><span class="go">متابعة ←</span></a>'}
