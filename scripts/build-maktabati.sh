@@ -18,7 +18,7 @@ for p in u b c d e f g h i j k l m n a o q r s t v w x y z; do
 done
 cp -r overrides/. "$OUT/maktabati/"
 # /maktabati (no trailing slash) -> /maktabati/ so relative paths resolve
-sed -i 's#<head>#<head><script>if(/\/maktabati$/.test(location.pathname))location.replace(location.pathname+"/"+location.search+location.hash)</script>#' "$OUT/maktabati/index.html"
+sed -i 's#<head>#<head><script>if(location.pathname.endsWith("/maktabati"))location.replace(location.pathname+"/"+location.search+location.hash)</script>#' "$OUT/maktabati/index.html"
 cd "$ROOT"
 rm -rf /tmp/mk
 echo "site files: $(find public -type f -not -path 'public/maktabati/*' | wc -l)  maktabati files: $(find public/maktabati -type f | wc -l)"
