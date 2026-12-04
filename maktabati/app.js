@@ -98,7 +98,7 @@ if(tpl){
  const ctrl=$('#ctrl'),toc=$('#toc');
  ctrl.innerHTML=(PROG.total?`<span class="prog" id="prog" title="الأنشطة المنجزة"></span>`:'')+`<button class="fl" id="bPrev" aria-label="الصفحة السابقة">${ICON.prev}</button><span class="pageinfo" id="pInfo"></span><button class="fl" id="bNext" aria-label="الصفحة التالية">${ICON.next}</button><button class="fl sm" id="bFull" aria-label="ملء الشاشة" title="ملء الشاشة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>`;
  $('#bFull').onclick=()=>{const d=document,B=d.body,on=!B.classList.contains('bookfs');B.classList.toggle('bookfs',on);try{if(on){const r=d.documentElement.requestFullscreen||d.documentElement.webkitRequestFullscreen;if(r){const p=r.call(d.documentElement);if(p&&p.catch)p.catch(()=>{})}}else if(d.fullscreenElement||d.webkitFullscreenElement){(d.exitFullscreen||d.webkitExitFullscreen).call(d)}}catch(e){}mode='';setTimeout(build,60)};
- const fsc=()=>{if(!(document.fullscreenElement||document.webkitFullscreenElement))document.body.classList.remove('bookfs');setTimeout(()=>{mode='';build()},150)};addEventListener('fullscreenchange',fsc);addEventListener('webkitfullscreenchange',fsc);
+ const fsc=()=>{if(!(document.fullscreenElement||document.webkitFullscreenElement))document.body.classList.remove('bookfs');setTimeout(()=>{try{lw=innerWidth;lh=innerHeight}catch(e){}mode='';build()},150)};addEventListener('fullscreenchange',fsc);addEventListener('webkitfullscreenchange',fsc);
  toc.innerHTML=pages.map((p,i)=>p.dataset.title?`<button data-go="${i}">${p.dataset.title}</button>`:'').join('');setTimeout(()=>{try{size()}catch(e){}},350);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{try{size()}catch(e){}});
  function face(i,side){const f=document.createElement('div');f.className='face '+side;const p=pages[i];
   if(p){const c=p.cloneNode(true);c.classList.add('pg');f.appendChild(c);if(p.classList.contains('cover'))f.classList.add('cover');if(p.classList.contains('backc'))f.classList.add('backc');
@@ -137,7 +137,7 @@ if(tpl){
  addEventListener('scroll',()=>{sw=null},true);
  book.addEventListener('pointerup',e=>{if(!sw||e.pointerId!==sw.id)return;const dx=e.clientX-sw.x,dy=e.clientY-sw.y,dt=Date.now()-sw.t;sw=null;
   if(Math.abs(dx)<80||Math.abs(dy)>Math.abs(dx)*.5||dt>700)return;const sel=getSelection&&String(getSelection()||'');if(sel)return;if(document.querySelector('.dragging,.lift,.drag-ghost'))return;go(dx>0?1:-1)});
- let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(build,120)});
+ let rt,lw=innerWidth,lh=innerHeight;addEventListener('resize',()=>{const w=innerWidth,h=innerHeight;if(w===lw&&Math.abs(h-lh)<160&&!document.fullscreenElement)return;lw=w;lh=h;clearTimeout(rt);rt=setTimeout(build,120)});
  build();
 }
 
