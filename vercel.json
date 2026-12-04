@@ -1,8 +1,12 @@
 {
   "version": 2,
   "functions": {
-    "api/edu.js": { "maxDuration": 60 },
-    "api/ghiyab-teacher-link.js": { "maxDuration": 60 }
+    "api/edu.js": {
+      "maxDuration": 60
+    },
+    "api/ghiyab-teacher-link.js": {
+      "maxDuration": 60
+    }
   },
   "headers": [
     {
@@ -202,11 +206,31 @@
     }
   ],
   "redirects": [
-    { "source": "/img", "destination": "/img/index.html", "permanent": false },
-    { "source": "/ghiyab-site/:path*", "destination": "/mm/index.html", "permanent": false },
-    { "source": "/mm", "destination": "/mm/index.html", "permanent": false }
+    {
+      "source": "/img",
+      "destination": "/img/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/ghiyab-site/:path*",
+      "destination": "/mm/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/mm",
+      "destination": "/mm/index.html",
+      "permanent": false
+    }
   ],
   "rewrites": [
+    {
+      "source": "/maktabati",
+      "destination": "https://maktabati-five.vercel.app/"
+    },
+    {
+      "source": "/maktabati/:path*",
+      "destination": "https://maktabati-five.vercel.app/:path*"
+    },
     {
       "source": "/api/:path*",
       "destination": "/api/:path*"
