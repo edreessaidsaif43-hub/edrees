@@ -1,5 +1,6 @@
 {
   "version": 2,
+  "buildCommand": "sh scripts/build-maktabati.sh",
   "functions": {
     "api/edu.js": {
       "maxDuration": 60
@@ -206,21 +207,6 @@
     }
   ],
   "redirects": [
-    {
-      "source": "/maktabati",
-      "destination": "https://maktabati-five.vercel.app/",
-      "permanent": false
-    },
-    {
-      "source": "/maktabati/",
-      "destination": "https://maktabati-five.vercel.app/",
-      "permanent": false
-    },
-    {
-      "source": "/maktabati/:path+",
-      "destination": "https://maktabati-five.vercel.app/:path+",
-      "permanent": false
-    },
     {
       "source": "/img",
       "destination": "/img/index.html",
