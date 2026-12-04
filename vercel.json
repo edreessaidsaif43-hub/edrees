@@ -212,8 +212,13 @@
       "permanent": false
     },
     {
-      "source": "/maktabati/:path*",
-      "destination": "https://maktabati-five.vercel.app/:path*",
+      "source": "/maktabati/",
+      "destination": "https://maktabati-five.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/maktabati/:path+",
+      "destination": "https://maktabati-five.vercel.app/:path+",
       "permanent": false
     },
     {
