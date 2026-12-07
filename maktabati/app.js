@@ -145,7 +145,7 @@ if(tpl){
 document.addEventListener('click',e=>{const T=e.target;
  const say=T.closest('.say');if(say){e.stopPropagation();if(say.classList.contains('playing')){V.stop();return}V.play(say.dataset.id,say.dataset.say,say.dataset.voice,say,say.dataset.nar);return}
  const ay=T.closest('.ayah');if(ay){const box=ay.closest('.ayat');Q.play([+ay.dataset.n],n=>$$('.ayah',box).forEach(x=>x.classList.toggle('on',+x.dataset.n===n)),+(box.dataset.s||1));return}
- const qa=T.closest('[data-quran]');if(qa){const box=qa.closest('.pg').querySelector('.ayat');Q.play($$('.ayah',box).map(x=>+x.dataset.n),n=>$$('.ayah',box).forEach(x=>x.classList.toggle('on',+x.dataset.n===n||n===0)),+(box.dataset.s||1));return}
+ const qa=T.closest('[data-quran]');if(qa){const box=(qa.dataset.box&&document.getElementById(qa.dataset.box))||qa.closest('.pg').querySelector('.ayat');if(!box){toast('لا توجد آيات مرتبطة بهذا الزر');return}Q.play($$('.ayah',box).map(x=>+x.dataset.n),n=>$$('.ayah',box).forEach(x=>x.classList.toggle('on',+x.dataset.n===n||n===0)),+(box.dataset.s||1));return}
  const op=T.closest('.opt');if(op){if(op.dataset.ok){op.classList.add('ok');celebrate();PROG.done(op)}else{op.classList.add('no');wrong();setTimeout(()=>op.classList.remove('no'),700)}return}
  const pk=T.closest('.pick');if(pk){const box=pk.closest('.picks');pk.classList.remove('ok','no');void pk.offsetWidth;
   if(pk.dataset.ok){pk.classList.add('ok');beep(880,.15,'triangle');if($$('.pick[data-ok]',box).every(x=>x.classList.contains('ok'))){celebrate();PROG.done(pk)}}else{pk.classList.add('no');wrong();const w=pk.dataset.why;if(w)toast(w)}return}
@@ -386,3 +386,58 @@ window.MK={PROG,V,toast,beep,LID,get celebrate(){return celebrate},get wrong(){r
 }
 /* ---------- FEAT: profile, unit tests, concept maps, glossary (feat.js + feat.css) ---------- */
 if(!window.__VM&&!window.__NOFEAT){try{const b=window.BASE||'',d=document,l=d.createElement('link');l.rel='stylesheet';l.href=b+'feat.css';d.head.appendChild(l);const s=d.createElement('script');s.src=b+'feat.js';d.body.appendChild(s)}catch(e){}}
+
+/* «مكتبتي التفاعلية» — وضع الدرس وحده (للطالب القادم من منصة نور)
+   عند فتح درس بالعنوان مع ?noor=1 يظهر الدرس وحده بلا تنقّل في المكتبة. */
+(function () {
+  'use strict';
+  var KEY = 'mkNoorLesson';
+  var LESSON = /^\/maktabati\/g\d+\/[^\/]+\.html$/;
+  var here = location.pathname;
+  var asked = /(?:^|[?&])noor=1(?:&|$)/.test(location.search);
+  var locked = null;
+  try { locked = sessionStorage.getItem(KEY); } catch (e) {}
+
+  if (asked && LESSON.test(here)) {
+    locked = here;
+    try { sessionStorage.setItem(KEY, here); } catch (e) {}
+  } else if (locked && here !== locked && /^\/maktabati\//.test(here)) {
+    location.replace(locked + '?noor=1');
+    return;
+  }
+  if (!locked || here !== locked) return;
+  if (!asked) { try { history.replaceState(history.state, '', here + '?noor=1' + location.hash); } catch (e) {} }
+
+  document.documentElement.classList.add('mk-noor');
+  var css = document.createElement('style');
+  css.textContent =
+    'html.mk-noor header.top .nav,html.mk-noor header.top .crumbs,html.mk-noor #fMe,html.mk-noor .mk-noor-off{display:none!important}' +
+    'html.mk-noor header.top a.brand{pointer-events:none;cursor:default}';
+  (document.head || document.documentElement).appendChild(css);
+
+  function away(a) {
+    var h = a.getAttribute('href');
+    if (!h || h.charAt(0) === '#' || /^(javascript|blob|data|mailto|tel):/i.test(h)) return false;
+    var u;
+    try { u = new URL(h, location.href); } catch (e) { return false; }
+    return u.origin === location.origin && u.pathname !== here;
+  }
+  function hide() {
+    Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (a) {
+      if (a.closest('header.top') && a.classList.contains('brand')) { a.removeAttribute('href'); return; }
+      if (away(a)) { a.classList.add('mk-noor-off'); a.setAttribute('aria-hidden', 'true'); a.setAttribute('tabindex', '-1'); }
+    });
+  }
+  function watch() {
+    hide();
+    var t = 0;
+    new MutationObserver(function () { clearTimeout(t); t = setTimeout(hide, 60); })
+      .observe(document.documentElement, { childList: true, subtree: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watch); else watch();
+
+  document.addEventListener('click', function (ev) {
+    var a = ev.target && ev.target.closest && ev.target.closest('a[href]');
+    if (a && away(a)) { ev.preventDefault(); ev.stopImmediatePropagation(); }
+  }, true);
+})();
