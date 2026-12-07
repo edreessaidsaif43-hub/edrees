@@ -1,0 +1,107 @@
+{
+ "subject": "english",
+ "grade": 1,
+ "title": "Glossary · مُعْجَمُ مُصْطَلَحاتِ اللُّغَةِ الْإِنْجِليزِيَّةِ",
+ "terms": [
+  {
+   "term": "Hello / Hi",
+   "def": "مَرْحَبًا: تَحِيَّةٌ نَقولُها عِنْدَ لِقاءِ الْأَصْدِقاءِ.",
+   "lesson": "hello"
+  },
+  {
+   "term": "friend",
+   "def": "صَديقٌ.",
+   "lesson": "family1"
+  },
+  {
+   "term": "What's your name?",
+   "def": "ما اسْمُكَ؟ وَالْجَوابُ: My name's ...",
+   "lesson": "family1"
+  },
+  {
+   "term": "family",
+   "def": "الْأُسْرَةُ: dad أَبٌ، mum أُمٌّ، brother أَخٌ، sister أُخْتٌ.",
+   "lesson": "family2"
+  },
+  {
+   "term": "Who's this?",
+   "def": "مَنْ هَذا؟ وَالْجَوابُ: This is my ...",
+   "lesson": "family2"
+  },
+  {
+   "term": "school bag",
+   "def": "الْحَقيبَةُ الْمَدْرَسِيَّةُ، وَفيها: pen قَلَمُ حِبْرٍ، eraser مِمْحاةٌ، ruler مِسْطَرَةٌ.",
+   "lesson": "bag1"
+  },
+  {
+   "term": "I've got a ...",
+   "def": "عِنْدي ...",
+   "lesson": "bag1"
+  },
+  {
+   "term": "pencil case",
+   "def": "مِقْلَمَةٌ، وَفيها: pencil قَلَمُ رَصاصٍ، crayon قَلَمُ تَلْوينٍ.",
+   "lesson": "bag2"
+  },
+  {
+   "term": "I haven't got a ...",
+   "def": "لَيْسَ عِنْدي ...",
+   "lesson": "bag2"
+  },
+  {
+   "term": "numbers",
+   "def": "الْأَعْدادُ: one ١، two ٢، three ٣، four ٤، five ٥، six ٦.",
+   "lesson": "numbers"
+  },
+  {
+   "term": "colours",
+   "def": "الْأَلْوانُ.",
+   "lesson": "numbers"
+  },
+  {
+   "term": "classroom",
+   "def": "غُرْفَةُ الصَّفِّ، وَفيها: door بابٌ، window نافِذَةٌ، whiteboard سَبّورَةٌ، teacher مُعَلِّمٌ.",
+   "lesson": "class1"
+  },
+  {
+   "term": "What's this?",
+   "def": "ما هَذا؟ وَالْجَوابُ: It's a ...",
+   "lesson": "class1"
+  },
+  {
+   "term": "in / on / under",
+   "def": "في / عَلى / تَحْتَ: كَلِماتٌ تَدُلُّ عَلى الْمَكانِ.",
+   "lesson": "class2"
+  },
+  {
+   "term": "chair / desk",
+   "def": "كُرْسِيٌّ / طاوِلَةٌ.",
+   "lesson": "class2"
+  },
+  {
+   "term": "toy",
+   "def": "لُعْبَةٌ، مِثْلُ: ball كُرَةٌ، car سَيّارَةٌ، teddy دُبٌّ، robot روبوتٌ.",
+   "lesson": "toys1"
+  },
+  {
+   "term": "What colour is it?",
+   "def": "ما لَوْنُهُ؟ وَالْجَوابُ: It's ...",
+   "lesson": "toys1"
+  },
+  {
+   "term": "favourite",
+   "def": "الْمُفَضَّلُ: الشَّيْءُ الَّذي أُحِبُّهُ أَكْثَرَ.",
+   "lesson": "toys2"
+  },
+  {
+   "term": "share",
+   "def": "يُشارِكُ: أَلْعَبُ مَعَ أَصْدِقائي بِأَلْعابي.",
+   "lesson": "toys2"
+  },
+  {
+   "term": "shapes",
+   "def": "الْأَشْكالُ: circle دائِرَةٌ، square مُرَبَّعٌ، triangle مُثَلَّثٌ، rectangle مُسْتَطيلٌ.",
+   "lesson": "shapes"
+  }
+ ]
+}

@@ -1,0 +1,667 @@
+{
+ "book": "g4-english-t1",
+ "units": {
+  "0": {
+   "title": "Welcome Unit",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Welcome Unit",
+     "main": true,
+     "desc": "This unit has 2 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "New neighbours",
+     "lesson": "welcome1",
+     "desc": "meet new friends and say where people are from • use countries and nationalities."
+    },
+    {
+     "id": "l0t0",
+     "label": "countries and nationalities",
+     "lesson": "welcome1",
+     "desc": "الْبُلْدانُ وَالْجِنْسِيّاتُ، مِثْلُ: Oman – Omani، Egypt – Egyptian، Britain – British."
+    },
+    {
+     "id": "l1",
+     "label": "Hobbies & numbers to 100",
+     "lesson": "welcome2",
+     "desc": "talk about hobbies with I like and I don’t like • say numbers from 50 to 100 and use plus, minus and equals."
+    },
+    {
+     "id": "l1t0",
+     "label": "I like / I don't like",
+     "lesson": "welcome2",
+     "desc": "أُحِبُّ / لا أُحِبُّ، مِثْلُ: I like reading."
+    },
+    {
+     "id": "l1t1",
+     "label": "plus / minus / equals",
+     "lesson": "welcome2",
+     "desc": "زائِدٌ / ناقِصٌ / يُساوي."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    }
+   ]
+  },
+  "1": {
+   "title": "Unit 1 · New school",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 1 · New school",
+     "main": true,
+     "desc": "This unit has 5 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "School subjects & First day at a new school",
+     "lesson": "school1",
+     "desc": "name school subjects, people and places • understand the story First day at a new school."
+    },
+    {
+     "id": "l0t0",
+     "label": "school subjects",
+     "lesson": "school1",
+     "desc": "الْمَوادُّ الدِّراسِيَّةُ: Maths الرِّياضِيّاتُ، Science الْعُلومُ، Art الْفُنونُ، P.E. الرِّياضَةُ، ICT تِقْنِيَةُ الْمَعْلوماتِ."
+    },
+    {
+     "id": "l1",
+     "label": "Timetables & how often",
+     "lesson": "school2",
+     "desc": "tell the time: o'clock, quarter past, half past, quarter to • ask When do we have …? and say how often."
+    },
+    {
+     "id": "l1t0",
+     "label": "timetable",
+     "lesson": "school2",
+     "desc": "الْجَدْوَلُ الدِّراسِيُّ. نَسْأَلُ: When do we have Maths?"
+    },
+    {
+     "id": "l2",
+     "label": "Unusual schools & making arrangements",
+     "lesson": "school3",
+     "desc": "talk about unusual schools around the world • make arrangements to meet a friend."
+    },
+    {
+     "id": "l2t0",
+     "label": "make arrangements",
+     "lesson": "school3",
+     "desc": "يُرَتِّبُ مَوْعِدًا لِلِقاءِ صَديقٍ."
+    },
+    {
+     "id": "l3",
+     "label": "Maryam's diary, writing & phonics",
+     "lesson": "school4",
+     "desc": "read a diary and find information • write about my favourite lesson with capital letters • say words with ie, igh, i_e and y."
+    },
+    {
+     "id": "l3t0",
+     "label": "diary",
+     "lesson": "school4",
+     "desc": "يَوْمِيّاتٌ: نَصٌّ نَكْتُبُ فيهِ ما حَدَثَ في يَوْمِنا."
+    },
+    {
+     "id": "l3t1",
+     "label": "capital letter",
+     "lesson": "school4",
+     "desc": "الْحَرْفُ الْكَبيرُ: نَبْدَأُ بِهِ الْجُمْلَةَ وَالْأَسْماءَ."
+    },
+    {
+     "id": "l4",
+     "label": "Unit 1 review & game",
+     "lesson": "school5",
+     "desc": "talk about my week with how often words • review the words and grammar of Unit 1."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "l2",
+     "to": "l2t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    },
+    {
+     "from": "l3",
+     "to": "l3t0",
+     "label": "key language"
+    },
+    {
+     "from": "l3",
+     "to": "l3t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l4",
+     "label": "lesson"
+    }
+   ]
+  },
+  "2": {
+   "title": "Unit 1 · Graded readers",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 1 · Graded readers",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Graded readers: Welcome to Our School & Hipp…",
+     "lesson": "readers1",
+     "desc": "read two short stories and answer questions • understand that good friends help each other."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "3": {
+   "title": "Unit 2 · Picnic time!",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 2 · Picnic time!",
+     "main": true,
+     "desc": "This unit has 5 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Food & The Secret Shed",
+     "lesson": "picnic1",
+     "desc": "name food and drinks and say if they are sweet or savoury • understand the story The Secret Shed."
+    },
+    {
+     "id": "l0t0",
+     "label": "sweet / savoury",
+     "lesson": "picnic1",
+     "desc": "حُلْوٌ / مالِحٌ: نَصِفُ بِهِما الطَّعامَ."
+    },
+    {
+     "id": "l1",
+     "label": "A lot of, some, any & containers",
+     "lesson": "picnic2",
+     "desc": "use a lot of, some, a few, a little and any • name containers: a cup of, a bowl of, a bottle of."
+    },
+    {
+     "id": "l1t0",
+     "label": "a lot of / some / any",
+     "lesson": "picnic2",
+     "desc": "كَثيرٌ مِنْ / بَعْضٌ / أَيُّ: كَلِماتٌ تَدُلُّ عَلى الْكَمِّيَّةِ."
+    },
+    {
+     "id": "l1t1",
+     "label": "containers",
+     "lesson": "picnic2",
+     "desc": "الْأَوْعِيَةُ: a cup of كوبٌ مِنْ، a bowl of وِعاءٌ مِنْ، a bottle of زُجاجَةٌ مِنْ، a can of عُلْبَةٌ مِنْ."
+    },
+    {
+     "id": "l2",
+     "label": "Food around the world & shopping for food",
+     "lesson": "picnic3",
+     "desc": "talk about food from different countries • ask for food in a shop politely."
+    },
+    {
+     "id": "l3",
+     "label": "Let's cook! Recipes & phonics",
+     "lesson": "picnic4",
+     "desc": "read and follow a recipe • use First, Then, After that and Last • say words with oa, o_e and ow."
+    },
+    {
+     "id": "l3t0",
+     "label": "recipe",
+     "lesson": "picnic4",
+     "desc": "وَصْفَةُ طَعامٍ، نُرَتِّبُ خُطُواتِها بِـ: First أَوَّلًا، Then ثُمَّ، After that بَعْدَ ذَلِكَ، Last أَخيرًا."
+    },
+    {
+     "id": "l4",
+     "label": "Unit 2 review & game",
+     "lesson": "picnic5",
+     "desc": "review food, drink and containers • ask and answer Is there any …? Are there any …?."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    },
+    {
+     "from": "l3",
+     "to": "l3t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l4",
+     "label": "lesson"
+    }
+   ]
+  },
+  "4": {
+   "title": "Unit 2 · Graded readers",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 2 · Graded readers",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Graded readers: The New Shop & A Bowl of Soup",
+     "lesson": "readers2",
+     "desc": "read two stories about food and shops • find there is / there are in a story."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "5": {
+   "title": "Bo's Learning Club 1",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Bo's Learning Club 1",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Bo's Learning Club 1: Sizes and shapes",
+     "lesson": "club1",
+     "desc": "describe size and shape: large, small, square, round, rectangular, triangular • say where things are and use question words."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "6": {
+   "title": "Unit 3 · Along the wadi",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 3 · Along the wadi",
+     "main": true,
+     "desc": "This unit has 5 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Landscapes & The Great Clean-up",
+     "lesson": "wadi1",
+     "desc": "name landscape words: river, lake, mountain, forest, island … • understand the story The Great Clean-up."
+    },
+    {
+     "id": "l0t0",
+     "label": "landscapes",
+     "lesson": "wadi1",
+     "desc": "الْمَناظِرُ الطَّبيعِيَّةُ: river نَهْرٌ، lake بُحَيْرَةٌ، mountain جَبَلٌ، forest غابَةٌ، island جَزيرَةٌ، waterfall شَلّالٌ."
+    },
+    {
+     "id": "l1",
+     "label": "Comparing: higher than, the highest",
+     "lesson": "wadi2",
+     "desc": "compare things with -er than • talk about the highest, the longest and the coldest."
+    },
+    {
+     "id": "l1t0",
+     "label": "higher than / the highest",
+     "lesson": "wadi2",
+     "desc": "أَعْلى مِنْ / الْأَعْلى: لِلْمُقارَنَةِ بَيْنَ الْأَشْياءِ."
+    },
+    {
+     "id": "l2",
+     "label": "Nature reserves & asking the way",
+     "lesson": "wadi3",
+     "desc": "talk about nature reserves in Oman • ask for and give directions."
+    },
+    {
+     "id": "l3",
+     "label": "Wadi rescue! Fact files & phonics",
+     "lesson": "wadi4",
+     "desc": "read an adventure story and a fact file • use capital letters for names of places • say words with ei and eigh."
+    },
+    {
+     "id": "l3t0",
+     "label": "fact file",
+     "lesson": "wadi4",
+     "desc": "بِطاقَةُ مَعْلوماتٍ عَنْ مَكانٍ أَوْ شَيْءٍ."
+    },
+    {
+     "id": "l4",
+     "label": "Unit 3 review & game",
+     "lesson": "wadi5",
+     "desc": "compare animals and things • review the words and grammar of Unit 3."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    },
+    {
+     "from": "l3",
+     "to": "l3t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l4",
+     "label": "lesson"
+    }
+   ]
+  },
+  "7": {
+   "title": "Unit 3 · Graded readers",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 3 · Graded readers",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Graded readers: The Boat Race & The Baby Bird",
+     "lesson": "readers3",
+     "desc": "read two stories with comparatives and superlatives • understand that we should help animals and keep nature clean."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "8": {
+   "title": "Unit 4 · All about jobs",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 4 · All about jobs",
+     "main": true,
+     "desc": "This unit has 5 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Jobs & The burglar",
+     "lesson": "jobs1",
+     "desc": "name twelve jobs and say what people do • understand the story The burglar."
+    },
+    {
+     "id": "l1",
+     "label": "What's he doing? & rules",
+     "lesson": "jobs2",
+     "desc": "ask and say what people are doing now • make rules with must and mustn't."
+    },
+    {
+     "id": "l2",
+     "label": "Unusual jobs & calling the emergency services",
+     "lesson": "jobs3",
+     "desc": "read about unusual jobs • call the emergency services and give my name and address."
+    },
+    {
+     "id": "l3",
+     "label": "I love my job! Reports & phonics",
+     "lesson": "jobs4",
+     "desc": "read about amazing jobs and a jobs report • say what I want to be when I grow up and why • say words with oo, ue and ew."
+    },
+    {
+     "id": "l4",
+     "label": "Unit 4 review & game",
+     "lesson": "jobs5",
+     "desc": "review jobs, the present continuous and rules • answer A1 Movers questions about jobs."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l4",
+     "label": "lesson"
+    }
+   ]
+  },
+  "9": {
+   "title": "Unit 4 · Graded readers",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 4 · Graded readers",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Graded readers: My Dad's a Mechanic & I Want…",
+     "lesson": "readers4",
+     "desc": "read two stories about jobs • find must, mustn't and the present continuous in a story."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "10": {
+   "title": "Bo's Learning Club 2",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Bo's Learning Club 2",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Bo's Learning Club 2: Health",
+     "lesson": "club2",
+     "desc": "name illnesses: a cold, a headache, a stomachache, a sore throat • give advice with should and shouldn't."
+    },
+    {
+     "id": "l0t0",
+     "label": "illnesses",
+     "lesson": "club2",
+     "desc": "الْأَمْراضُ: a cold زُكامٌ، a headache صُداعٌ، a stomachache أَلَمُ الْبَطْنِ، a sore throat الْتِهابُ الْحَلْقِ."
+    },
+    {
+     "id": "l0t1",
+     "label": "should / shouldn't",
+     "lesson": "club2",
+     "desc": "يَنْبَغي / لا يَنْبَغي: لِتَقْديمِ النَّصيحَةِ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    }
+   ]
+  },
+  "11": {
+   "title": "Review",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Review",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Progress path: semester review",
+     "lesson": "review",
+     "desc": "review all four units of Class Book 4A • answer questions about the stories and the grammar."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  }
+ }
+}

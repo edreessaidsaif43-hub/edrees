@@ -1,0 +1,92 @@
+{
+ "subject": "english",
+ "grade": 4,
+ "title": "Glossary · مُعْجَمُ مُصْطَلَحاتِ اللُّغَةِ الْإِنْجِليزِيَّةِ",
+ "terms": [
+  {
+   "term": "countries and nationalities",
+   "def": "الْبُلْدانُ وَالْجِنْسِيّاتُ، مِثْلُ: Oman – Omani، Egypt – Egyptian، Britain – British.",
+   "lesson": "welcome1"
+  },
+  {
+   "term": "I like / I don't like",
+   "def": "أُحِبُّ / لا أُحِبُّ، مِثْلُ: I like reading.",
+   "lesson": "welcome2"
+  },
+  {
+   "term": "plus / minus / equals",
+   "def": "زائِدٌ / ناقِصٌ / يُساوي.",
+   "lesson": "welcome2"
+  },
+  {
+   "term": "school subjects",
+   "def": "الْمَوادُّ الدِّراسِيَّةُ: Maths الرِّياضِيّاتُ، Science الْعُلومُ، Art الْفُنونُ، P.E. الرِّياضَةُ، ICT تِقْنِيَةُ الْمَعْلوماتِ.",
+   "lesson": "school1"
+  },
+  {
+   "term": "timetable",
+   "def": "الْجَدْوَلُ الدِّراسِيُّ. نَسْأَلُ: When do we have Maths?",
+   "lesson": "school2"
+  },
+  {
+   "term": "make arrangements",
+   "def": "يُرَتِّبُ مَوْعِدًا لِلِقاءِ صَديقٍ.",
+   "lesson": "school3"
+  },
+  {
+   "term": "diary",
+   "def": "يَوْمِيّاتٌ: نَصٌّ نَكْتُبُ فيهِ ما حَدَثَ في يَوْمِنا.",
+   "lesson": "school4"
+  },
+  {
+   "term": "capital letter",
+   "def": "الْحَرْفُ الْكَبيرُ: نَبْدَأُ بِهِ الْجُمْلَةَ وَالْأَسْماءَ.",
+   "lesson": "school4"
+  },
+  {
+   "term": "sweet / savoury",
+   "def": "حُلْوٌ / مالِحٌ: نَصِفُ بِهِما الطَّعامَ.",
+   "lesson": "picnic1"
+  },
+  {
+   "term": "a lot of / some / any",
+   "def": "كَثيرٌ مِنْ / بَعْضٌ / أَيُّ: كَلِماتٌ تَدُلُّ عَلى الْكَمِّيَّةِ.",
+   "lesson": "picnic2"
+  },
+  {
+   "term": "containers",
+   "def": "الْأَوْعِيَةُ: a cup of كوبٌ مِنْ، a bowl of وِعاءٌ مِنْ، a bottle of زُجاجَةٌ مِنْ، a can of عُلْبَةٌ مِنْ.",
+   "lesson": "picnic2"
+  },
+  {
+   "term": "recipe",
+   "def": "وَصْفَةُ طَعامٍ، نُرَتِّبُ خُطُواتِها بِـ: First أَوَّلًا، Then ثُمَّ، After that بَعْدَ ذَلِكَ، Last أَخيرًا.",
+   "lesson": "picnic4"
+  },
+  {
+   "term": "landscapes",
+   "def": "الْمَناظِرُ الطَّبيعِيَّةُ: river نَهْرٌ، lake بُحَيْرَةٌ، mountain جَبَلٌ، forest غابَةٌ، island جَزيرَةٌ، waterfall شَلّالٌ.",
+   "lesson": "wadi1"
+  },
+  {
+   "term": "higher than / the highest",
+   "def": "أَعْلى مِنْ / الْأَعْلى: لِلْمُقارَنَةِ بَيْنَ الْأَشْياءِ.",
+   "lesson": "wadi2"
+  },
+  {
+   "term": "fact file",
+   "def": "بِطاقَةُ مَعْلوماتٍ عَنْ مَكانٍ أَوْ شَيْءٍ.",
+   "lesson": "wadi4"
+  },
+  {
+   "term": "illnesses",
+   "def": "الْأَمْراضُ: a cold زُكامٌ، a headache صُداعٌ، a stomachache أَلَمُ الْبَطْنِ، a sore throat الْتِهابُ الْحَلْقِ.",
+   "lesson": "club2"
+  },
+  {
+   "term": "should / shouldn't",
+   "def": "يَنْبَغي / لا يَنْبَغي: لِتَقْديمِ النَّصيحَةِ.",
+   "lesson": "club2"
+  }
+ ]
+}

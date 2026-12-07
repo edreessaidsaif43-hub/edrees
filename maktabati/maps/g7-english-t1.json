@@ -1,0 +1,564 @@
+{
+ "book": "g7-english-t1",
+ "units": {
+  "0": {
+   "title": "Welcome Unit",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Welcome Unit",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "The WOW! Team",
+     "lesson": "welcome",
+     "desc": "introduce myself in English • read the About us page and answer questions about it • talk about what I like doing."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "1": {
+   "title": "Unit 1 · Entertainment",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 1 · Entertainment",
+     "main": true,
+     "desc": "This unit has 5 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Entertainment jobs & the WOW! Talent Show",
+     "lesson": "ent1",
+     "desc": "name jobs in entertainment • describe what a person does in a job • use I get it, That's cool and I've no idea."
+    },
+    {
+     "id": "l0t0",
+     "label": "entertainment jobs",
+     "lesson": "ent1",
+     "desc": "مِهَنُ التَّرْفيهِ: presenter مُذيعٌ، comedian مُمَثِّلٌ هَزْلِيٌّ، clown مُهَرِّجٌ، puppeteer مُحَرِّكُ الدُّمى."
+    },
+    {
+     "id": "l1",
+     "label": "Present perfect with since and for",
+     "lesson": "ent2",
+     "desc": "use the Present perfect with since and for • ask and answer How long ...? • understand a short conversation about a holiday."
+    },
+    {
+     "id": "l1t0",
+     "label": "since / for",
+     "lesson": "ent2",
+     "desc": "مُنْذُ (نُقْطَةٍ زَمَنِيَّةٍ) / لِمُدَّةِ: تُسْتَخْدَمانِ مَعَ Present perfect."
+    },
+    {
+     "id": "l1t1",
+     "label": "How long ...?",
+     "lesson": "ent2",
+     "desc": "مُنْذُ مَتى ...؟"
+    },
+    {
+     "id": "l2",
+     "label": "My Muscat diary & places of entertainment",
+     "lesson": "ent3",
+     "desc": "read a diary and find the order of events • name places of entertainment • use -ed and -ing adjectives • use the Present continuous for future arrangements."
+    },
+    {
+     "id": "l2t0",
+     "label": "places of entertainment",
+     "lesson": "ent3",
+     "desc": "أَماكِنُ التَّرْفيهِ: aquarium حَوْضُ الْأَسْماكِ، science museum مُتْحَفُ الْعُلومِ، art gallery مَعْرِضُ الْفُنونِ."
+    },
+    {
+     "id": "l3",
+     "label": "Performers around the world, project & buyin…",
+     "lesson": "ent4",
+     "desc": "read about Al Haboot and Cirque du Soleil • plan a poster for a performance • buy tickets in English."
+    },
+    {
+     "id": "l4",
+     "label": "Adverts, YOUR page & exam practice",
+     "lesson": "ent5",
+     "desc": "read an advert and answer questions • write an advert with a logo, a slogan and a special offer • practise exam tasks about plans and places."
+    },
+    {
+     "id": "l4t0",
+     "label": "advert",
+     "lesson": "ent5",
+     "desc": "إِعْلانٌ، وَفيهِ: logo شِعارٌ، slogan عِبارَةٌ دِعائِيَّةٌ، special offer عَرْضٌ خاصٌّ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "l2",
+     "to": "l2t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l4",
+     "label": "lesson"
+    },
+    {
+     "from": "l4",
+     "to": "l4t0",
+     "label": "key language"
+    }
+   ]
+  },
+  "2": {
+   "title": "Unit 1 · Graded readers",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 1 · Graded readers",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Graded readers: The Entertainment Tour & The…",
+     "lesson": "read1",
+     "desc": "understand two short stories about entertainment • retell a story in my own words."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "3": {
+   "title": "Unit 2 · Awesome animals",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 2 · Awesome animals",
+     "main": true,
+     "desc": "This unit has 5 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Animal body parts & the WOW! Quiz",
+     "lesson": "ani1",
+     "desc": "name parts of animals' bodies • describe an animal and play a guessing game • classify animals by their body features."
+    },
+    {
+     "id": "l0t0",
+     "label": "animal body parts",
+     "lesson": "ani1",
+     "desc": "أَجْزاءُ جِسْمِ الْحَيَوانِ: claws مَخالِبُ، whiskers شَوارِبُ، beak مِنْقارٌ، scales حَراشِفُ، hump سَنامٌ."
+    },
+    {
+     "id": "l1",
+     "label": "In the park: may, might, could, can't and must",
+     "lesson": "ani2",
+     "desc": "use may, might, could, can't and must for deduction • read a dialogue and answer questions • say what an animal might be."
+    },
+    {
+     "id": "l1t0",
+     "label": "may / might / could",
+     "lesson": "ani2",
+     "desc": "رُبَّما: لِلتَّعْبيرِ عَنِ الِاحْتِمالِ."
+    },
+    {
+     "id": "l1t1",
+     "label": "must / can't",
+     "lesson": "ani2",
+     "desc": "لا بُدَّ أَنَّ / لا يُمْكِنُ أَنَّ: لِلِاسْتِنْتاجِ الْمُؤَكَّدِ."
+    },
+    {
+     "id": "l2",
+     "label": "Folk tale: the platypus, animal verbs & the …",
+     "lesson": "ani3",
+     "desc": "read a folk tale and say what it teaches • use animal verbs • use the first conditional."
+    },
+    {
+     "id": "l2t0",
+     "label": "folk tale",
+     "lesson": "ani3",
+     "desc": "حِكايَةٌ شَعْبِيَّةٌ."
+    },
+    {
+     "id": "l2t1",
+     "label": "animal verbs",
+     "lesson": "ani3",
+     "desc": "أَفْعالُ الْحَيَواناتِ: bite يَعَضُّ، sting يَلْدَغُ، dig يَحْفِرُ، roar يَزْأَرُ، lay eggs يَبيضُ."
+    },
+    {
+     "id": "l3",
+     "label": "National animals, project & likes and dislikes",
+     "lesson": "ani4",
+     "desc": "read about national animals • make a world map of national animals • say what I like and don't like."
+    },
+    {
+     "id": "l4",
+     "label": "Information texts, YOUR page & exam practice",
+     "lesson": "ani5",
+     "desc": "read a fact file and an information text • write an information text using a fact file • use it's and its correctly."
+    },
+    {
+     "id": "l4t0",
+     "label": "fact file",
+     "lesson": "ani5",
+     "desc": "بِطاقَةُ مَعْلوماتٍ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "l2",
+     "to": "l2t0",
+     "label": "key language"
+    },
+    {
+     "from": "l2",
+     "to": "l2t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l4",
+     "label": "lesson"
+    },
+    {
+     "from": "l4",
+     "to": "l4t0",
+     "label": "key language"
+    }
+   ]
+  },
+  "4": {
+   "title": "Unit 2 · Graded readers",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 2 · Graded readers",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Graded readers: The Desert Safari & The Natu…",
+     "lesson": "read2",
+     "desc": "understand two short stories about animals • retell a story in my own words."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "5": {
+   "title": "Unit 3 · Travel",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 3 · Travel",
+     "main": true,
+     "desc": "This unit has 5 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Travel items & Frank's travel tips",
+     "lesson": "trav1",
+     "desc": "name things to take on a trip • read travel tips • say what I am going to take."
+    },
+    {
+     "id": "l0t0",
+     "label": "travel items",
+     "lesson": "trav1",
+     "desc": "أَغْراضُ السَّفَرِ: suitcase حَقيبَةُ سَفَرٍ، passport جَوازُ سَفَرٍ، guidebook كِتابُ دَليلٍ، raincoat مِعْطَفُ مَطَرٍ."
+    },
+    {
+     "id": "l1",
+     "label": "Packing for London: going to and will",
+     "lesson": "trav2",
+     "desc": "use going to for plans and will for quick decisions • understand a dialogue about packing • use Of course, Good plan and Thanks for your help."
+    },
+    {
+     "id": "l1t0",
+     "label": "going to / will",
+     "lesson": "trav2",
+     "desc": "going to لِلْخُطَطِ الْمُسْبَقَةِ، وَwill لِلْقَراراتِ السَّريعَةِ."
+    },
+    {
+     "id": "l2",
+     "label": "Science fiction story, travel verbs & timeta…",
+     "lesson": "trav3",
+     "desc": "read a science fiction story • use verbs for a journey • use the Present simple for timetables."
+    },
+    {
+     "id": "l2t0",
+     "label": "science fiction",
+     "lesson": "trav3",
+     "desc": "الْخَيالُ الْعِلْمِيُّ."
+    },
+    {
+     "id": "l2t1",
+     "label": "catch a bus / get on",
+     "lesson": "trav3",
+     "desc": "يَلْحَقُ بِالْحافِلَةِ / يَصْعَدُ."
+    },
+    {
+     "id": "l3",
+     "label": "Famous railways, project & feelings about th…",
+     "lesson": "trav4",
+     "desc": "read about two famous railways • plan a railway map • say how I feel about the future."
+    },
+    {
+     "id": "l4",
+     "label": "Emails, YOUR page & exam practice",
+     "lesson": "trav5",
+     "desc": "read a formal email and find the information • write a formal email with Dear ... and Yours,  • use adjectives to make a text more interesting."
+    },
+    {
+     "id": "l4t0",
+     "label": "formal email",
+     "lesson": "trav5",
+     "desc": "بَريدٌ إِلِكْتْرونِيٌّ رَسْمِيٌّ، يَبْدَأُ بِـ Dear ... وَيَنْتَهي بِـ Yours, ..."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "l2",
+     "to": "l2t0",
+     "label": "key language"
+    },
+    {
+     "from": "l2",
+     "to": "l2t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l4",
+     "label": "lesson"
+    },
+    {
+     "from": "l4",
+     "to": "l4t0",
+     "label": "key language"
+    }
+   ]
+  },
+  "6": {
+   "title": "Unit 3 · Graded readers",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 3 · Graded readers",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Graded readers: The Game on the Train & A Ne…",
+     "lesson": "read3",
+     "desc": "understand two short stories about travel • retell a story in my own words."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "7": {
+   "title": "WOW! Learning Club 1",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "WOW! Learning Club 1",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Learning Club: months, seasons and telling t…",
+     "lesson": "club1",
+     "desc": "name the months and seasons • understand why time and seasons are different around the world • tell the time with o'clock, quarter past, half past and quarter to."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "8": {
+   "title": "WOW! Learning Club 1 · Science",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "WOW! Learning Club 1 · Science",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Learning Club: Carroll diagrams",
+     "lesson": "club2",
+     "desc": "use a Carroll diagram to classify things • say what energy a place or machine needs."
+    },
+    {
+     "id": "l0t0",
+     "label": "Carroll diagram",
+     "lesson": "club2",
+     "desc": "مُخَطَّطُ كارول: جَدْوَلٌ لِتَصْنيفِ الْأَشْياءِ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    }
+   ]
+  },
+  "9": {
+   "title": "Fun corners · Review",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Fun corners · Review",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Fun corners & grammar review",
+     "lesson": "review",
+     "desc": "practise the grammar of Units 1, 2 and 3 • play games with vocabulary and grammar."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,437 @@
+{
+ "book": "g1-english-t1",
+ "units": {
+  "0": {
+   "title": "Welcome",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Welcome",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Hello!",
+     "lesson": "hello",
+     "desc": "say Hello and Hi • say the names of my new friends."
+    },
+    {
+     "id": "l0t0",
+     "label": "Hello / Hi",
+     "lesson": "hello",
+     "desc": "مَرْحَبًا: تَحِيَّةٌ نَقولُها عِنْدَ لِقاءِ الْأَصْدِقاءِ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    }
+   ]
+  },
+  "1": {
+   "title": "Unit 1: Family and friends",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Family and friends",
+     "main": true,
+     "desc": "This unit has 2 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Family and friends",
+     "lesson": "family1",
+     "desc": "say boy, girl, cat, friend • ask What's your name? and answer My name's ."
+    },
+    {
+     "id": "l0t0",
+     "label": "friend",
+     "lesson": "family1",
+     "desc": "صَديقٌ."
+    },
+    {
+     "id": "l0t1",
+     "label": "What's your name?",
+     "lesson": "family1",
+     "desc": "ما اسْمُكَ؟ وَالْجَوابُ: My name's ..."
+    },
+    {
+     "id": "l1",
+     "label": "My family",
+     "lesson": "family2",
+     "desc": "say dad, mum, brother, sister • ask Who's this? and answer This is my ."
+    },
+    {
+     "id": "l1t0",
+     "label": "family",
+     "lesson": "family2",
+     "desc": "الْأُسْرَةُ: dad أَبٌ، mum أُمٌّ، brother أَخٌ، sister أُخْتٌ."
+    },
+    {
+     "id": "l1t1",
+     "label": "Who's this?",
+     "lesson": "family2",
+     "desc": "مَنْ هَذا؟ وَالْجَوابُ: This is my ..."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    }
+   ]
+  },
+  "2": {
+   "title": "Unit 2: My school bag",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "My school bag",
+     "main": true,
+     "desc": "This unit has 2 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "My school bag",
+     "lesson": "bag1",
+     "desc": "say pen, eraser, ruler, bag • say I've got a ."
+    },
+    {
+     "id": "l0t0",
+     "label": "school bag",
+     "lesson": "bag1",
+     "desc": "الْحَقيبَةُ الْمَدْرَسِيَّةُ، وَفيها: pen قَلَمُ حِبْرٍ، eraser مِمْحاةٌ، ruler مِسْطَرَةٌ."
+    },
+    {
+     "id": "l0t1",
+     "label": "I've got a ...",
+     "lesson": "bag1",
+     "desc": "عِنْدي ..."
+    },
+    {
+     "id": "l1",
+     "label": "Look after your things",
+     "lesson": "bag2",
+     "desc": "say book, crayon, pencil, pencil case • say I haven't got a ."
+    },
+    {
+     "id": "l1t0",
+     "label": "pencil case",
+     "lesson": "bag2",
+     "desc": "مِقْلَمَةٌ، وَفيها: pencil قَلَمُ رَصاصٍ، crayon قَلَمُ تَلْوينٍ."
+    },
+    {
+     "id": "l1t1",
+     "label": "I haven't got a ...",
+     "lesson": "bag2",
+     "desc": "لَيْسَ عِنْدي ..."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    }
+   ]
+  },
+  "3": {
+   "title": "Meg's Learning Club 1",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Meg's Learning Club 1",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Numbers and colours",
+     "lesson": "numbers",
+     "desc": "count from one to six • say the colours."
+    },
+    {
+     "id": "l0t0",
+     "label": "numbers",
+     "lesson": "numbers",
+     "desc": "الْأَعْدادُ: one ١، two ٢، three ٣، four ٤، five ٥، six ٦."
+    },
+    {
+     "id": "l0t1",
+     "label": "colours",
+     "lesson": "numbers",
+     "desc": "الْأَلْوانُ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    }
+   ]
+  },
+  "4": {
+   "title": "Unit 3: Our classroom",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Our classroom",
+     "main": true,
+     "desc": "This unit has 2 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Our classroom",
+     "lesson": "class1",
+     "desc": "say door, teacher, whiteboard, window • ask What's this? and answer It's a ."
+    },
+    {
+     "id": "l0t0",
+     "label": "classroom",
+     "lesson": "class1",
+     "desc": "غُرْفَةُ الصَّفِّ، وَفيها: door بابٌ، window نافِذَةٌ، whiteboard سَبّورَةٌ، teacher مُعَلِّمٌ."
+    },
+    {
+     "id": "l0t1",
+     "label": "What's this?",
+     "lesson": "class1",
+     "desc": "ما هَذا؟ وَالْجَوابُ: It's a ..."
+    },
+    {
+     "id": "l1",
+     "label": "Be tidy",
+     "lesson": "class2",
+     "desc": "say chair, desk, floor, wall • say in, on and under."
+    },
+    {
+     "id": "l1t0",
+     "label": "in / on / under",
+     "lesson": "class2",
+     "desc": "في / عَلى / تَحْتَ: كَلِماتٌ تَدُلُّ عَلى الْمَكانِ."
+    },
+    {
+     "id": "l1t1",
+     "label": "chair / desk",
+     "lesson": "class2",
+     "desc": "كُرْسِيٌّ / طاوِلَةٌ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    }
+   ]
+  },
+  "5": {
+   "title": "Unit 4: My favourite toy",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "My favourite toy",
+     "main": true,
+     "desc": "This unit has 2 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "My favourite toy",
+     "lesson": "toys1",
+     "desc": "say ball, car, teddy, robot • ask What colour is it? and answer It's ."
+    },
+    {
+     "id": "l0t0",
+     "label": "toy",
+     "lesson": "toys1",
+     "desc": "لُعْبَةٌ، مِثْلُ: ball كُرَةٌ، car سَيّارَةٌ، teddy دُبٌّ، robot روبوتٌ."
+    },
+    {
+     "id": "l0t1",
+     "label": "What colour is it?",
+     "lesson": "toys1",
+     "desc": "ما لَوْنُهُ؟ وَالْجَوابُ: It's ..."
+    },
+    {
+     "id": "l1",
+     "label": "Share",
+     "lesson": "toys2",
+     "desc": "say yo-yo, doll, plane, train • ask What's your favourite toy?."
+    },
+    {
+     "id": "l1t0",
+     "label": "favourite",
+     "lesson": "toys2",
+     "desc": "الْمُفَضَّلُ: الشَّيْءُ الَّذي أُحِبُّهُ أَكْثَرَ."
+    },
+    {
+     "id": "l1t1",
+     "label": "share",
+     "lesson": "toys2",
+     "desc": "يُشارِكُ: أَلْعَبُ مَعَ أَصْدِقائي بِأَلْعابي."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    }
+   ]
+  },
+  "6": {
+   "title": "Meg's Learning Club 2",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Meg's Learning Club 2",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Shapes",
+     "lesson": "shapes",
+     "desc": "say circle, square, triangle, rectangle • count the sides of shapes."
+    },
+    {
+     "id": "l0t0",
+     "label": "shapes",
+     "lesson": "shapes",
+     "desc": "الْأَشْكالُ: circle دائِرَةٌ، square مُرَبَّعٌ، triangle مُثَلَّثٌ، rectangle مُسْتَطيلٌ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    }
+   ]
+  }
+ }
+}

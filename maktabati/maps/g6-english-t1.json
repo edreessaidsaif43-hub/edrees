@@ -1,0 +1,520 @@
+{
+ "book": "g6-english-t1",
+ "units": {
+  "0": {
+   "title": "Welcome Unit",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Welcome Unit",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "The WOW! Team",
+     "lesson": "welcome",
+     "desc": "talk about the WOW! Team and the online magazine • use adjectives to describe people."
+    },
+    {
+     "id": "l0t0",
+     "label": "adjectives",
+     "lesson": "welcome",
+     "desc": "صِفاتٌ لِوَصْفِ النّاسِ: energetic نَشيطٌ، brave شُجاعٌ، clever ذَكِيٌّ، chatty كَثيرُ الْكَلامِ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    }
+   ]
+  },
+  "1": {
+   "title": "Unit 1 · Free-time fun",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 1 · Free-time fun",
+     "main": true,
+     "desc": "This unit has 4 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Sports & the Present simple v Present contin…",
+     "lesson": "free1",
+     "desc": "name sports with go, play and do • use the Present simple and the Present continuous correctly."
+    },
+    {
+     "id": "l0t0",
+     "label": "go / play / do",
+     "lesson": "free1",
+     "desc": "أَفْعالٌ مَعَ الرِّياضاتِ: go swimming، play volleyball، do karate."
+    },
+    {
+     "id": "l0t1",
+     "label": "Present simple / Present continuous",
+     "lesson": "free1",
+     "desc": "الْمُضارِعُ الْبَسيطُ لِلْعاداتِ، وَالْمُضارِعُ الْمُسْتَمِرُّ لِما يَحْدُثُ الْآنَ."
+    },
+    {
+     "id": "l1",
+     "label": "Picture story & hobbies",
+     "lesson": "free2",
+     "desc": "name hobbies with the correct verbs • use state verbs (like, love, hate, prefer) with -ing • understand a picture story."
+    },
+    {
+     "id": "l1t0",
+     "label": "state verbs",
+     "lesson": "free2",
+     "desc": "أَفْعالُ الْحالَةِ: like يُحِبُّ، love يَعْشَقُ، hate يَكْرَهُ، prefer يُفَضِّلُ، وَيَأْتي بَعْدَها فِعْلٌ بِـ -ing."
+    },
+    {
+     "id": "l2",
+     "label": "Culture, project & suggestions",
+     "lesson": "free3",
+     "desc": "talk about sports and hobbies around the world • make and respond to suggestions."
+    },
+    {
+     "id": "l2t0",
+     "label": "suggestion",
+     "lesson": "free3",
+     "desc": "اقْتِراحٌ، مِثْلُ: Let's ... / How about ...?"
+    },
+    {
+     "id": "l3",
+     "label": "Interview & review",
+     "lesson": "free4",
+     "desc": "read and understand an interview • write interview questions and answers."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "l2",
+     "to": "l2t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    }
+   ]
+  },
+  "2": {
+   "title": "Unit 1 · Graded readers",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 1 · Graded readers",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Graded readers: Let's Play Volleyball! & The…",
+     "lesson": "read1",
+     "desc": "read stories about sports and hobbies • follow the events of a story in order."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "3": {
+   "title": "Unit 2 · Technology",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 2 · Technology",
+     "main": true,
+     "desc": "This unit has 4 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Devices & could / had to",
+     "lesson": "tech1",
+     "desc": "name devices and technology words • use could / couldn't and had to / didn't have to."
+    },
+    {
+     "id": "l0t0",
+     "label": "devices",
+     "lesson": "tech1",
+     "desc": "الْأَجْهِزَةُ: laptop حاسوبٌ مَحْمولٌ، headphones سَمّاعاتٌ، speaker مُكَبِّرُ صَوْتٍ، smartphone هاتِفٌ ذَكِيٌّ."
+    },
+    {
+     "id": "l0t1",
+     "label": "had to / didn't have to",
+     "lesson": "tech1",
+     "desc": "كانَ يَجِبُ / لَمْ يَكُنْ يَجِبُ (في الْماضي)."
+    },
+    {
+     "id": "l1",
+     "label": "Poem: A smarter smartphone & comparative adv…",
+     "lesson": "tech2",
+     "desc": "read a poem about technology • use technology phrases • use comparative adverbs."
+    },
+    {
+     "id": "l1t0",
+     "label": "upload / download",
+     "lesson": "tech2",
+     "desc": "يَرْفَعُ مِلَفًّا / يُنَزِّلُ مِلَفًّا."
+    },
+    {
+     "id": "l1t1",
+     "label": "go online",
+     "lesson": "tech2",
+     "desc": "يَتَّصِلُ بِالْإِنْتَرْنِتِ."
+    },
+    {
+     "id": "l2",
+     "label": "Special needs, project & asking for help",
+     "lesson": "tech3",
+     "desc": "talk about how technology helps people • ask for help politely."
+    },
+    {
+     "id": "l3",
+     "label": "Reviews & YOUR page",
+     "lesson": "tech4",
+     "desc": "read and understand reviews • write a review with good and bad points."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    }
+   ]
+  },
+  "4": {
+   "title": "Unit 2 · Graded readers",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 2 · Graded readers",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Graded readers: The Lost Phone & The Animal …",
+     "lesson": "read2",
+     "desc": "read stories about technology • use comparative adverbs in stories."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "5": {
+   "title": "Unit 3 · Places",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 3 · Places",
+     "main": true,
+     "desc": "This unit has 4 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Places & relative pronouns",
+     "lesson": "places1",
+     "desc": "name places and buildings • use who, which, that, where and when."
+    },
+    {
+     "id": "l0t0",
+     "label": "places",
+     "lesson": "places1",
+     "desc": "الْأَماكِنُ: castle قَلْعَةٌ، harbour ميناءٌ، stadium مَلْعَبٌ، tower بُرْجٌ، skyscraper ناطِحَةُ سَحابٍ، factory مَصْنَعٌ."
+    },
+    {
+     "id": "l0t1",
+     "label": "relative pronouns",
+     "lesson": "places1",
+     "desc": "ضَمائِرُ الْوَصْلِ: who لِلْأَشْخاصِ، which لِلْأَشْياءِ، where لِلْمَكانِ، when لِلزَّمانِ."
+    },
+    {
+     "id": "l1",
+     "label": "Mystery story & parts of buildings",
+     "lesson": "places2",
+     "desc": "read a mystery story • name parts of a building • use the Past continuous with when."
+    },
+    {
+     "id": "l1t0",
+     "label": "parts of a building",
+     "lesson": "places2",
+     "desc": "أَجْزاءُ الْمَبْنى: ceiling سَقْفٌ داخِلِيٌّ، floor أَرْضِيَّةٌ، roof سَطْحٌ، corridor مَمَرٌّ، stairs دَرَجٌ، lift مِصْعَدٌ."
+    },
+    {
+     "id": "l2",
+     "label": "Ancient cities & asking for directions",
+     "lesson": "places3",
+     "desc": "read about ancient cities • ask for and give directions in a building."
+    },
+    {
+     "id": "l2t0",
+     "label": "directions",
+     "lesson": "places3",
+     "desc": "الِاتِّجاهاتُ: turn left اتَّجِهْ يَسارًا، turn right اتَّجِهْ يَمينًا، go straight on امْشِ إِلى الْأَمامِ."
+    },
+    {
+     "id": "l2t1",
+     "label": "ancient",
+     "lesson": "places3",
+     "desc": "قَديمٌ جِدًّا، مِثْلُ: ancient cities."
+    },
+    {
+     "id": "l3",
+     "label": "Short stories & YOUR page",
+     "lesson": "places4",
+     "desc": "read and write short stories • use said words in stories."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "l2",
+     "to": "l2t0",
+     "label": "key language"
+    },
+    {
+     "from": "l2",
+     "to": "l2t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    }
+   ]
+  },
+  "6": {
+   "title": "Unit 3 · Graded readers",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 3 · Graded readers",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Graded readers: 'Be an Architect' Day & The …",
+     "lesson": "read3",
+     "desc": "read stories about buildings • use relative pronouns and the Past continuous in stories."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "7": {
+   "title": "WOW! Learning Club 1",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "WOW! Learning Club 1",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Learning Club: directions in a town",
+     "lesson": "club1",
+     "desc": "name places in a town • ask for and give directions."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "8": {
+   "title": "WOW! Learning Club 1 · Science",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "WOW! Learning Club 1 · Science",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Learning Club: How can we classify technology?",
+     "lesson": "club2",
+     "desc": "classify technology in groups • use a tree diagram."
+    },
+    {
+     "id": "l0t0",
+     "label": "classify",
+     "lesson": "club2",
+     "desc": "يُصَنِّفُ: يَضَعُ الْأَشْياءَ في مَجْموعاتٍ."
+    },
+    {
+     "id": "l0t1",
+     "label": "tree diagram",
+     "lesson": "club2",
+     "desc": "مُخَطَّطٌ شَجَرِيٌّ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    }
+   ]
+  },
+  "9": {
+   "title": "Fun corners · Review",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Fun corners · Review",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Fun corners & revision",
+     "lesson": "review",
+     "desc": "practise the grammar of Welcome, Units 1-3 • play games with definitions and directions."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  }
+ }
+}

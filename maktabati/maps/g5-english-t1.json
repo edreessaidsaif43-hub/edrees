@@ -1,0 +1,422 @@
+{
+ "book": "g5-english-t1",
+ "units": {
+  "0": {
+   "title": "Welcome Unit",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Welcome Unit",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Welcome back!",
+     "lesson": "welcome",
+     "desc": "talk about routines with when, before and after • describe what people look like."
+    },
+    {
+     "id": "l0t0",
+     "label": "before / after",
+     "lesson": "welcome",
+     "desc": "قَبْلَ / بَعْدَ: لِلْحَديثِ عَنْ تَرْتيبِ الْأَعْمالِ الْيَوْمِيَّةِ."
+    },
+    {
+     "id": "l0t1",
+     "label": "curly / straight hair",
+     "lesson": "welcome",
+     "desc": "شَعْرٌ مُجَعَّدٌ / شَعْرٌ أَمْلَسُ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    }
+   ]
+  },
+  "1": {
+   "title": "Unit 1: Talent show",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Talent show",
+     "main": true,
+     "desc": "This unit has 4 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Talent show",
+     "lesson": "talent1",
+     "desc": "use personality adjectives • compare people with comparatives and superlatives."
+    },
+    {
+     "id": "l0t0",
+     "label": "personality adjectives",
+     "lesson": "talent1",
+     "desc": "صِفاتُ الشَّخْصِيَّةِ: shy خَجولٌ، confident واثِقٌ، lazy كَسولٌ، hard-working مُجْتَهِدٌ، kind لَطيفٌ، polite مُهَذَّبٌ."
+    },
+    {
+     "id": "l0t1",
+     "label": "comparatives and superlatives",
+     "lesson": "talent1",
+     "desc": "صِيَغُ الْمُقارَنَةِ وَالتَّفْضيلِ، مِثْلُ: taller أَطْوَلُ، the tallest الْأَطْوَلُ."
+    },
+    {
+     "id": "l1",
+     "label": "Good at & good manners",
+     "lesson": "talent2",
+     "desc": "say what I'm good at (good at + -ing) • talk about good manners around the world."
+    },
+    {
+     "id": "l1t0",
+     "label": "good at",
+     "lesson": "talent2",
+     "desc": "ماهِرٌ في، وَيَأْتي بَعْدَها فِعْلٌ يَنْتَهي بِـ -ing، مِثْلُ: I'm good at baking."
+    },
+    {
+     "id": "l1t1",
+     "label": "good manners",
+     "lesson": "talent2",
+     "desc": "الْآدابُ الْحَسَنَةُ."
+    },
+    {
+     "id": "l2",
+     "label": "Describing people & reading",
+     "lesson": "talent3",
+     "desc": "ask and answer What is he like? • read a report and find information."
+    },
+    {
+     "id": "l2t0",
+     "label": "What is he like?",
+     "lesson": "talent3",
+     "desc": "ما صِفاتُهُ؟ (سُؤالٌ عَنِ الشَّخْصِيَّةِ)."
+    },
+    {
+     "id": "l3",
+     "label": "Graded readers: The Baking Day & The Tennis …",
+     "lesson": "readers1",
+     "desc": "read and understand short stories • find the characters and what they are like."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "l2",
+     "to": "l2t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    }
+   ]
+  },
+  "2": {
+   "title": "Unit 2: Then and now",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Then and now",
+     "main": true,
+     "desc": "This unit has 3 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Then and now",
+     "lesson": "then1",
+     "desc": "name technology words • talk about the past with the past simple."
+    },
+    {
+     "id": "l0t0",
+     "label": "technology",
+     "lesson": "then1",
+     "desc": "التِّقْنِيَةُ: keyboard لَوْحَةُ الْمَفاتيحِ، tablet حاسوبٌ لَوْحِيٌّ، mobile phone هاتِفٌ نَقّالٌ، letter رِسالَةٌ."
+    },
+    {
+     "id": "l0t1",
+     "label": "past simple",
+     "lesson": "then1",
+     "desc": "الْماضي الْبَسيطُ: لِلْحَديثِ عَمّا حَدَثَ في الْماضي."
+    },
+    {
+     "id": "l1",
+     "label": "Could & couldn't · Museums",
+     "lesson": "then2",
+     "desc": "say what I could and couldn't do • ask for information politely."
+    },
+    {
+     "id": "l1t0",
+     "label": "could / couldn't",
+     "lesson": "then2",
+     "desc": "اسْتَطاعَ / لَمْ يَسْتَطِعْ (في الْماضي)."
+    },
+    {
+     "id": "l1t1",
+     "label": "museum",
+     "lesson": "then2",
+     "desc": "مُتْحَفٌ."
+    },
+    {
+     "id": "l2",
+     "label": "Graded readers: Technology Museum & The Spec…",
+     "lesson": "readers2",
+     "desc": "read stories about the past • understand that winning is not the most important thing."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    }
+   ]
+  },
+  "3": {
+   "title": "Unit 3: Let us explore!",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Let us explore!",
+     "main": true,
+     "desc": "This unit has 3 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Let's explore!",
+     "lesson": "space1",
+     "desc": "name things in space • talk about the future with will and won't."
+    },
+    {
+     "id": "l0t0",
+     "label": "space",
+     "lesson": "space1",
+     "desc": "الْفَضاءُ: planet كَوْكَبٌ، star نَجْمٌ، comet مُذَنَّبٌ، rocket صاروخٌ، satellite قَمَرٌ صِناعِيٌّ، telescope تِلِسْكوبٌ."
+    },
+    {
+     "id": "l0t1",
+     "label": "will / won't",
+     "lesson": "space1",
+     "desc": "سَوْفَ / لَنْ: لِلْحَديثِ عَنِ الْمُسْتَقْبَلِ."
+    },
+    {
+     "id": "l1",
+     "label": "Big numbers · Frankincense Land",
+     "lesson": "space2",
+     "desc": "say big numbers • read about frankincense and the space station."
+    },
+    {
+     "id": "l1t0",
+     "label": "frankincense",
+     "lesson": "space2",
+     "desc": "اللُّبانُ."
+    },
+    {
+     "id": "l2",
+     "label": "Graded readers: The Space Race & The New Tel…",
+     "lesson": "readers3",
+     "desc": "read space stories • talk about being kind to friends."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    }
+   ]
+  },
+  "4": {
+   "title": "Unit 4: Off to the shops",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Off to the shops",
+     "main": true,
+     "desc": "This unit has 3 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Off to the shops",
+     "lesson": "shops1",
+     "desc": "name different shops • use who and which."
+    },
+    {
+     "id": "l0t0",
+     "label": "shops",
+     "lesson": "shops1",
+     "desc": "الْمَحَلّاتُ: butcher's مَلْحَمَةٌ، greengrocer's مَحَلُّ الْخَضْراواتِ، pharmacy صَيْدَلِيَّةٌ، jeweller's مَحَلُّ الْمُجَوْهَراتِ."
+    },
+    {
+     "id": "l0t1",
+     "label": "who / which",
+     "lesson": "shops1",
+     "desc": "الَّذي: who لِلْأَشْخاصِ، وَwhich لِلْأَشْياءِ."
+    },
+    {
+     "id": "l1",
+     "label": "Money · Corner shops · Asking for a price",
+     "lesson": "shops2",
+     "desc": "talk about money and saving with have to • ask for a price in a shop."
+    },
+    {
+     "id": "l1t0",
+     "label": "save / spend",
+     "lesson": "shops2",
+     "desc": "يَدَّخِرُ / يُنْفِقُ."
+    },
+    {
+     "id": "l1t1",
+     "label": "have to",
+     "lesson": "shops2",
+     "desc": "يَجِبُ أَنْ."
+    },
+    {
+     "id": "l2",
+     "label": "Graded readers & Learning Club",
+     "lesson": "readers4",
+     "desc": "read shopping stories • name the planets in order."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    }
+   ]
+  }
+ }
+}

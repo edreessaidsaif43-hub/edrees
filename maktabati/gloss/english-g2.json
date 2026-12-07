@@ -1,0 +1,97 @@
+{
+ "subject": "english",
+ "grade": 2,
+ "title": "Glossary · مُعْجَمُ مُصْطَلَحاتِ اللُّغَةِ الْإِنْجِليزِيَّةِ",
+ "terms": [
+  {
+   "term": "How old are you?",
+   "def": "كَمْ عُمْرُكَ؟ وَالْجَوابُ: I'm seven.",
+   "lesson": "hello"
+  },
+  {
+   "term": "toys",
+   "def": "الْأَلْعابُ، مِثْلُ: puzzle أُحْجِيَةٌ، doll دُمْيَةٌ، teddy دُبٌّ.",
+   "lesson": "toys1"
+  },
+  {
+   "term": "What's this?",
+   "def": "ما هَذا؟ وَالْجَوابُ: It's a ...",
+   "lesson": "toys1"
+  },
+  {
+   "term": "outdoor toys",
+   "def": "أَلْعابُ الْخارِجِ: kite طائِرَةٌ وَرَقِيَّةٌ، bike دَرّاجَةٌ، slide زَلّاقَةٌ، swing أُرْجوحَةٌ.",
+   "lesson": "toys2"
+  },
+  {
+   "term": "Is it a ...?",
+   "def": "هَلْ هُوَ ...؟ وَالْجَوابُ: Yes, it is. / No, it isn't.",
+   "lesson": "toys2"
+  },
+  {
+   "term": "This is / These are",
+   "def": "This is my pen: هَذا قَلَمي (لِلْمُفْرَدِ). These are my pens: هَذِهِ أَقْلامي (لِلْجَمْعِ).",
+   "lesson": "school1"
+  },
+  {
+   "term": "sharpener / scissors",
+   "def": "مِبْراةٌ / مِقَصٌّ.",
+   "lesson": "school1"
+  },
+  {
+   "term": "Where's the ...?",
+   "def": "أَيْنَ ...؟ وَالْجَوابُ: It's in / on / under ...",
+   "lesson": "school2"
+  },
+  {
+   "term": "shelf / cupboard",
+   "def": "رَفٌّ / خِزانَةٌ.",
+   "lesson": "school2"
+  },
+  {
+   "term": "big / small",
+   "def": "كَبيرٌ / صَغيرٌ.",
+   "lesson": "club1"
+  },
+  {
+   "term": "noisy / scary / interesting",
+   "def": "مُزْعِجٌ / مُخيفٌ / مُمْتِعٌ.",
+   "lesson": "club1"
+  },
+  {
+   "term": "body",
+   "def": "الْجِسْمُ: head رَأْسٌ، arms ذِراعانِ، hands يَدانِ، legs ساقانِ، feet قَدَمانِ.",
+   "lesson": "body1"
+  },
+  {
+   "term": "I've got ...",
+   "def": "عِنْدي ...، مِثْلُ: I've got two arms.",
+   "lesson": "body1"
+  },
+  {
+   "term": "actions",
+   "def": "أَفْعالُ الْحَرَكَةِ: move يَتَحَرَّكُ، bend يَنْحَني، stretch يَتَمَدَّدُ، clap يُصَفِّقُ.",
+   "lesson": "body2"
+  },
+  {
+   "term": "family",
+   "def": "الْعائِلَةُ: grandma جَدَّةٌ، grandad جَدٌّ، uncle عَمٌّ أَوْ خالٌ، aunt عَمَّةٌ أَوْ خالَةٌ، cousin ابْنُ الْعَمِّ أَوِ الْخالِ.",
+   "lesson": "family1"
+  },
+  {
+   "term": "He's got / She's got",
+   "def": "هُوَ عِنْدَهُ / هِيَ عِنْدَها.",
+   "lesson": "family2"
+  },
+  {
+   "term": "Her name's ... / His name's ...",
+   "def": "اسْمُها ... / اسْمُهُ ...",
+   "lesson": "family2"
+  },
+  {
+   "term": "There is / There are",
+   "def": "يوجَدُ: There is لِلْمُفْرَدِ، وَThere are لِلْجَمْعِ.",
+   "lesson": "club2"
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "book": "g2-english-t1",
+ "units": {
+  "0": {
+   "title": "Welcome",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Welcome",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Hello!",
+     "lesson": "hello",
+     "desc": "say numbers 1–10 • say colours • ask How old are you?."
+    },
+    {
+     "id": "l0t0",
+     "label": "How old are you?",
+     "lesson": "hello",
+     "desc": "كَمْ عُمْرُكَ؟ وَالْجَوابُ: I'm seven."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    }
+   ]
+  },
+  "1": {
+   "title": "Unit 1: Look at my toys!",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Look at my toys!",
+     "main": true,
+     "desc": "This unit has 2 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Look at my toys!",
+     "lesson": "toys1",
+     "desc": "say ten toy words • ask What's this? and answer It's a ."
+    },
+    {
+     "id": "l0t0",
+     "label": "toys",
+     "lesson": "toys1",
+     "desc": "الْأَلْعابُ، مِثْلُ: puzzle أُحْجِيَةٌ، doll دُمْيَةٌ، teddy دُبٌّ."
+    },
+    {
+     "id": "l0t1",
+     "label": "What's this?",
+     "lesson": "toys1",
+     "desc": "ما هَذا؟ وَالْجَوابُ: It's a ..."
+    },
+    {
+     "id": "l1",
+     "label": "Outdoor toys",
+     "lesson": "toys2",
+     "desc": "say outdoor toys • ask Is it a ...? and answer Yes, it is. / No, it isn't • share my toys politely."
+    },
+    {
+     "id": "l1t0",
+     "label": "outdoor toys",
+     "lesson": "toys2",
+     "desc": "أَلْعابُ الْخارِجِ: kite طائِرَةٌ وَرَقِيَّةٌ، bike دَرّاجَةٌ، slide زَلّاقَةٌ، swing أُرْجوحَةٌ."
+    },
+    {
+     "id": "l1t1",
+     "label": "Is it a ...?",
+     "lesson": "toys2",
+     "desc": "هَلْ هُوَ ...؟ وَالْجَوابُ: Yes, it is. / No, it isn't."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    }
+   ]
+  },
+  "2": {
+   "title": "Unit 2: Where's my pen?",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Where's my pen?",
+     "main": true,
+     "desc": "This unit has 3 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Where's my pen?",
+     "lesson": "school1",
+     "desc": "say ten classroom objects • say This is my ... / These are my ."
+    },
+    {
+     "id": "l0t0",
+     "label": "This is / These are",
+     "lesson": "school1",
+     "desc": "This is my pen: هَذا قَلَمي (لِلْمُفْرَدِ). These are my pens: هَذِهِ أَقْلامي (لِلْجَمْعِ)."
+    },
+    {
+     "id": "l0t1",
+     "label": "sharpener / scissors",
+     "lesson": "school1",
+     "desc": "مِبْراةٌ / مِقَصٌّ."
+    },
+    {
+     "id": "l1",
+     "label": "My classroom",
+     "lesson": "school2",
+     "desc": "say classroom furniture • ask Where's the ...? and answer It's in / on / under  • borrow things politely."
+    },
+    {
+     "id": "l1t0",
+     "label": "Where's the ...?",
+     "lesson": "school2",
+     "desc": "أَيْنَ ...؟ وَالْجَوابُ: It's in / on / under ..."
+    },
+    {
+     "id": "l1t1",
+     "label": "shelf / cupboard",
+     "lesson": "school2",
+     "desc": "رَفٌّ / خِزانَةٌ."
+    },
+    {
+     "id": "l2",
+     "label": "Atomic's Learning Club 1",
+     "lesson": "club1",
+     "desc": "describe things: big, small, noisy, scary, interesting • name the five senses."
+    },
+    {
+     "id": "l2t0",
+     "label": "big / small",
+     "lesson": "club1",
+     "desc": "كَبيرٌ / صَغيرٌ."
+    },
+    {
+     "id": "l2t1",
+     "label": "noisy / scary / interesting",
+     "lesson": "club1",
+     "desc": "مُزْعِجٌ / مُخيفٌ / مُمْتِعٌ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "l2",
+     "to": "l2t0",
+     "label": "key language"
+    },
+    {
+     "from": "l2",
+     "to": "l2t1",
+     "label": "key language"
+    }
+   ]
+  },
+  "3": {
+   "title": "Unit 3: Move your body!",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Move your body!",
+     "main": true,
+     "desc": "This unit has 2 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Move your body!",
+     "lesson": "body1",
+     "desc": "say ten body words • say I've got one head / two arms."
+    },
+    {
+     "id": "l0t0",
+     "label": "body",
+     "lesson": "body1",
+     "desc": "الْجِسْمُ: head رَأْسٌ، arms ذِراعانِ، hands يَدانِ، legs ساقانِ، feet قَدَمانِ."
+    },
+    {
+     "id": "l0t1",
+     "label": "I've got ...",
+     "lesson": "body1",
+     "desc": "عِنْدي ...، مِثْلُ: I've got two arms."
+    },
+    {
+     "id": "l1",
+     "label": "Move and stretch",
+     "lesson": "body2",
+     "desc": "say action words: move, bend, stretch, touch, stamp, clap • pay a compliment: What a cool picture!."
+    },
+    {
+     "id": "l1t0",
+     "label": "actions",
+     "lesson": "body2",
+     "desc": "أَفْعالُ الْحَرَكَةِ: move يَتَحَرَّكُ، bend يَنْحَني، stretch يَتَمَدَّدُ، clap يُصَفِّقُ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "l0",
+     "to": "l0t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    }
+   ]
+  },
+  "4": {
+   "title": "Unit 4: Meet my family",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Meet my family",
+     "main": true,
+     "desc": "This unit has 3 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Meet my family",
+     "lesson": "family1",
+     "desc": "say ten family words • ask Who's this? and answer It's my ."
+    },
+    {
+     "id": "l0t0",
+     "label": "family",
+     "lesson": "family1",
+     "desc": "الْعائِلَةُ: grandma جَدَّةٌ، grandad جَدٌّ، uncle عَمٌّ أَوْ خالٌ، aunt عَمَّةٌ أَوْ خالَةٌ، cousin ابْنُ الْعَمِّ أَوِ الْخالِ."
+    },
+    {
+     "id": "l1",
+     "label": "My brother's birthday",
+     "lesson": "family2",
+     "desc": "say He's got / She's got • introduce my family: This is my sister. Her name's ."
+    },
+    {
+     "id": "l1t0",
+     "label": "He's got / She's got",
+     "lesson": "family2",
+     "desc": "هُوَ عِنْدَهُ / هِيَ عِنْدَها."
+    },
+    {
+     "id": "l1t1",
+     "label": "Her name's ... / His name's ...",
+     "lesson": "family2",
+     "desc": "اسْمُها ... / اسْمُهُ ..."
+    },
+    {
+     "id": "l2",
+     "label": "Atomic's Learning Club 2",
+     "lesson": "club2",
+     "desc": "say There is / There are • name places in my town."
+    },
+    {
+     "id": "l2t0",
+     "label": "There is / There are",
+     "lesson": "club2",
+     "desc": "يوجَدُ: There is لِلْمُفْرَدِ، وَThere are لِلْجَمْعِ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "l1",
+     "to": "l1t1",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "l2",
+     "to": "l2t0",
+     "label": "key language"
+    }
+   ]
+  }
+ }
+}

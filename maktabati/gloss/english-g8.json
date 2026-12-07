@@ -1,0 +1,132 @@
+{
+ "subject": "english",
+ "grade": 8,
+ "title": "Glossary · مُعْجَمُ مُصْطَلَحاتِ اللُّغَةِ الْإِنْجِليزِيَّةِ",
+ "terms": [
+  {
+   "term": "question words",
+   "def": "كَلِماتُ الِاسْتِفْهامِ: where أَيْنَ، when مَتى، who مَنْ، what ماذا، why لِماذا، how many كَمْ.",
+   "lesson": "welcome2"
+  },
+  {
+   "term": "environment",
+   "def": "الْبيئَةُ: recycle يُعيدُ التَّدْويرَ، pollution تَلَوُّثٌ، protect يَحْمي.",
+   "lesson": "planet1"
+  },
+  {
+   "term": "save energy",
+   "def": "يُوَفِّرُ الطّاقَةَ.",
+   "lesson": "planet2"
+  },
+  {
+   "term": "diary",
+   "def": "يَوْمِيّاتٌ: نَصٌّ يَكْتُبُ فيهِ الشَّخْصُ ما حَدَثَ لَهُ.",
+   "lesson": "planet4"
+  },
+  {
+   "term": "extreme weather",
+   "def": "الطَّقْسُ الْقاسي: hailstorm عاصِفَةُ بَرَدٍ، thunder and lightning رَعْدٌ وَبَرْقٌ، snowstorm عاصِفَةٌ ثَلْجِيَّةٌ.",
+   "lesson": "planet5"
+  },
+  {
+   "term": "reported speech",
+   "def": "الْكَلامُ الْمَنْقولُ: نَنْقُلُ بِهِ ما قالَهُ شَخْصٌ آخَرُ.",
+   "lesson": "planet5"
+  },
+  {
+   "term": "should / ought to",
+   "def": "يَنْبَغي: لِتَقْديمِ النَّصيحَةِ. وَكَذَلِكَ: If I were you, ...",
+   "lesson": "planet7"
+  },
+  {
+   "term": "report",
+   "def": "تَقْريرٌ: نَصٌّ يَعْرِضُ مَعْلوماتٍ وَلَهُ فِكْرَةٌ رَئيسَةٌ.",
+   "lesson": "planet8"
+  },
+  {
+   "term": "firstly / secondly / in conclusion",
+   "def": "أَوَّلًا / ثانِيًا / في الْخِتامِ: رَوابِطُ لِتَنْظيمِ التَّقْريرِ.",
+   "lesson": "planet9"
+  },
+  {
+   "term": "survey",
+   "def": "اسْتِبانَةٌ.",
+   "lesson": "planet9"
+  },
+  {
+   "term": "extreme sports",
+   "def": "الرِّياضاتُ الْخَطِرَةُ: rock climbing تَسَلُّقُ الصُّخورِ، sandboarding التَّزَلُّجُ عَلى الرِّمالِ، motor racing سِباقُ السَّيّاراتِ.",
+   "lesson": "adv1"
+  },
+  {
+   "term": "reflexive pronouns",
+   "def": "الضَّمائِرُ الْمُنْعَكِسَةُ: myself نَفْسي، yourself نَفْسَكَ، himself نَفْسَهُ، themselves أَنْفُسَهُمْ.",
+   "lesson": "adv3"
+  },
+  {
+   "term": "adventure story",
+   "def": "قِصَّةُ مُغامَرَةٍ.",
+   "lesson": "adv4"
+  },
+  {
+   "term": "Past perfect",
+   "def": "الْماضي التّامُّ (had + التَّصْريفِ الثّالِثِ): لِحَدَثٍ وَقَعَ قَبْلَ حَدَثٍ آخَرَ في الْماضي.",
+   "lesson": "adv5"
+  },
+  {
+   "term": "sunrise / sunset",
+   "def": "شُروقُ الشَّمْسِ / غُروبُ الشَّمْسِ.",
+   "lesson": "adv5"
+  },
+  {
+   "term": "I'd rather / I'd prefer",
+   "def": "أُفَضِّلُ: لِلتَّعْبيرِ عَنِ التَّفْضيلِ.",
+   "lesson": "adv7"
+  },
+  {
+   "term": "brochure",
+   "def": "مَطْوِيَّةٌ دِعائِيَّةٌ، نَسْتَخْدِمُ فيها صِفاتٍ قَوِيَّةً مِثْلَ excellent وَbrilliant.",
+   "lesson": "adv9"
+  },
+  {
+   "term": "shopping words",
+   "def": "كَلِماتُ التَّسَوُّقِ: on sale في التَّخْفيضاتِ، queue طابورٌ، till صُنْدوقُ الدَّفْعِ، receipt إيصالٌ.",
+   "lesson": "shop1"
+  },
+  {
+   "term": "rhyme",
+   "def": "الْقافِيَةُ: تَشابُهُ الصَّوْتِ في أَواخِرِ الْأَسْطُرِ الشِّعْرِيَّةِ.",
+   "lesson": "shop4"
+  },
+  {
+   "term": "second conditional",
+   "def": "الْجُمْلَةُ الشَّرْطِيَّةُ الثّانِيَةُ (if + Past simple, would): لِلْمَواقِفِ الْخَيالِيَّةِ.",
+   "lesson": "shop5"
+  },
+  {
+   "term": "complaint / refund",
+   "def": "شَكْوى / اسْتِرْدادُ الْمَبْلَغِ.",
+   "lesson": "shop7"
+  },
+  {
+   "term": "exchange",
+   "def": "يَسْتَبْدِلُ السِّلْعَةَ.",
+   "lesson": "shop7"
+  },
+  {
+   "term": "subject box",
+   "def": "خانَةُ الْمَوْضوعِ في الْبَريدِ الْإِلِكْتْرونِيِّ.",
+   "lesson": "shop8"
+  },
+  {
+   "term": "informal email",
+   "def": "بَريدٌ إِلِكْتْرونِيٌّ غَيْرُ رَسْمِيٍّ، نَكْتُبُهُ لِلْأَصْدِقاءِ.",
+   "lesson": "shop9"
+  },
+  {
+   "term": "cause / effect",
+   "def": "السَّبَبُ / النَّتيجَةُ. نَسْتَخْدِمُ because وَbecause of.",
+   "lesson": "club2"
+  }
+ ]
+}

@@ -1,0 +1,789 @@
+{
+ "book": "g8-english-t1",
+ "units": {
+  "0": {
+   "title": "Welcome · Let's get started!",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Welcome · Let's get started!",
+     "main": true,
+     "desc": "This unit has 2 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "The WOW! Team: your ideas",
+     "lesson": "welcome1",
+     "desc": "say who the new WOW! Team is • understand what readers want in the magazine • say which topics I am most interested in."
+    },
+    {
+     "id": "l1",
+     "label": "Team Talk: About Us",
+     "lesson": "welcome2",
+     "desc": "read the About Us page and answer questions about it • use the question words where, how many, when, who, what and why • ask and answer questions about myself."
+    },
+    {
+     "id": "l1t0",
+     "label": "question words",
+     "lesson": "welcome2",
+     "desc": "كَلِماتُ الِاسْتِفْهامِ: where أَيْنَ، when مَتى، who مَنْ، what ماذا، why لِماذا، how many كَمْ."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    }
+   ]
+  },
+  "1": {
+   "title": "Unit 1 · Our planet",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 1 · Our planet",
+     "main": true,
+     "desc": "This unit has 12 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Protect the environment",
+     "lesson": "planet1",
+     "desc": "say words for the environment, like recycle and pollution • sort words into problems and things we can do • say how I can help the planet."
+    },
+    {
+     "id": "l0t0",
+     "label": "environment",
+     "lesson": "planet1",
+     "desc": "الْبيئَةُ: recycle يُعيدُ التَّدْويرَ، pollution تَلَوُّثٌ، protect يَحْمي."
+    },
+    {
+     "id": "l1",
+     "label": "Let’s save energy!",
+     "lesson": "planet2",
+     "desc": "understand a dialogue about saving energy • use Brilliant!, I know! and Me too! • say what my school can do to save energy."
+    },
+    {
+     "id": "l1t0",
+     "label": "save energy",
+     "lesson": "planet2",
+     "desc": "يُوَفِّرُ الطّاقَةَ."
+    },
+    {
+     "id": "l2",
+     "label": "Modal verbs: should, must, need to",
+     "lesson": "planet3",
+     "desc": "use should, shouldn’t, must, mustn’t, need to and needn’t • talk about rules at school • understand a listening about recycling and saving energy."
+    },
+    {
+     "id": "l3",
+     "label": "Book Club: A frightening experience",
+     "lesson": "planet4",
+     "desc": "say what a diary is • read a diary about a frightening experience • say what I would do in a cyclone."
+    },
+    {
+     "id": "l3t0",
+     "label": "diary",
+     "lesson": "planet4",
+     "desc": "يَوْمِيّاتٌ: نَصٌّ يَكْتُبُ فيهِ الشَّخْصُ ما حَدَثَ لَهُ."
+    },
+    {
+     "id": "l4",
+     "label": "Extreme weather and reported speech",
+     "lesson": "planet5",
+     "desc": "name types of extreme weather • report questions and commands • use ask, tell, if and not to correctly."
+    },
+    {
+     "id": "l4t0",
+     "label": "extreme weather",
+     "lesson": "planet5",
+     "desc": "الطَّقْسُ الْقاسي: hailstorm عاصِفَةُ بَرَدٍ، thunder and lightning رَعْدٌ وَبَرْقٌ، snowstorm عاصِفَةٌ ثَلْجِيَّةٌ."
+    },
+    {
+     "id": "l5",
+     "label": "Climate change and animals",
+     "lesson": "planet6",
+     "desc": "say how climate change can cause problems for animals • read facts about polar bears, pandas and Arabian tahrs • plan how to help an endangered animal."
+    },
+    {
+     "id": "l6",
+     "label": "English in action: Giving advice",
+     "lesson": "planet7",
+     "desc": "give advice with should, ought to, could and if I were you • understand a dialogue about helping animals • say mustn’t, shouldn’t and needn’t."
+    },
+    {
+     "id": "l6t0",
+     "label": "should / ought to",
+     "lesson": "planet7",
+     "desc": "يَنْبَغي: لِتَقْديمِ النَّصيحَةِ. وَكَذَلِكَ: If I were you, ..."
+    },
+    {
+     "id": "l7",
+     "label": "Reports: plastic pollution in the sea",
+     "lesson": "planet8",
+     "desc": "read a report and find the main idea • use diagrams to understand a text • say why plastic pollution is a problem."
+    },
+    {
+     "id": "l7t0",
+     "label": "report",
+     "lesson": "planet8",
+     "desc": "تَقْريرٌ: نَصٌّ يَعْرِضُ مَعْلوماتٍ وَلَهُ فِكْرَةٌ رَئيسَةٌ."
+    },
+    {
+     "id": "l8",
+     "label": "Writing a report about a survey",
+     "lesson": "planet9",
+     "desc": "read a report about a survey • use firstly, secondly, in conclusion and however • write a report with a clear title and facts only."
+    },
+    {
+     "id": "l8t0",
+     "label": "firstly / secondly / in conclusion",
+     "lesson": "planet9",
+     "desc": "أَوَّلًا / ثانِيًا / في الْخِتامِ: رَوابِطُ لِتَنْظيمِ التَّقْريرِ."
+    },
+    {
+     "id": "l9",
+     "label": "Your page and exam practice",
+     "lesson": "planet10",
+     "desc": "read comments about the unit • choose the correct word to fit a gap • listen for the answer to a question."
+    },
+    {
+     "id": "l10",
+     "label": "Graded reader: The Cyclone",
+     "lesson": "reader1",
+     "desc": "read a story about a cyclone and a sea turtle • use must and mustn’t in a story • retell the story."
+    },
+    {
+     "id": "l11",
+     "label": "Graded reader: At the Recycling Centre",
+     "lesson": "reader2",
+     "desc": "read a story about a recycling centre • say what a conveyor belt and a magnet do in the story • retell the story."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    },
+    {
+     "from": "l3",
+     "to": "l3t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l4",
+     "label": "lesson"
+    },
+    {
+     "from": "l4",
+     "to": "l4t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l5",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l6",
+     "label": "lesson"
+    },
+    {
+     "from": "l6",
+     "to": "l6t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l7",
+     "label": "lesson"
+    },
+    {
+     "from": "l7",
+     "to": "l7t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l8",
+     "label": "lesson"
+    },
+    {
+     "from": "l8",
+     "to": "l8t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l9",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l10",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l11",
+     "label": "lesson"
+    }
+   ]
+  },
+  "2": {
+   "title": "Unit 2 · Adventure sports",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 2 · Adventure sports",
+     "main": true,
+     "desc": "This unit has 12 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Extreme sports",
+     "lesson": "adv1",
+     "desc": "name extreme sports • understand what the WOW! Team say about extreme sports • say which sports I like and why."
+    },
+    {
+     "id": "l0t0",
+     "label": "extreme sports",
+     "lesson": "adv1",
+     "desc": "الرِّياضاتُ الْخَطِرَةُ: rock climbing تَسَلُّقُ الصُّخورِ، sandboarding التَّزَلُّجُ عَلى الرِّمالِ، motor racing سِباقُ السَّيّاراتِ."
+    },
+    {
+     "id": "l1",
+     "label": "Do children hurt themselves?",
+     "lesson": "adv2",
+     "desc": "understand a dialogue about extreme sports • use I suppose so, I told you so! and Not really • say what I think about children and extreme sports."
+    },
+    {
+     "id": "l2",
+     "label": "Reflexive pronouns",
+     "lesson": "adv3",
+     "desc": "use myself, yourself, himself, herself, itself, ourselves, yourselves and themselves • understand three short conversations about sports • talk about a time I hurt myself."
+    },
+    {
+     "id": "l2t0",
+     "label": "reflexive pronouns",
+     "lesson": "adv3",
+     "desc": "الضَّمائِرُ الْمُنْعَكِسَةُ: myself نَفْسي، yourself نَفْسَكَ، himself نَفْسَهُ، themselves أَنْفُسَهُمْ."
+    },
+    {
+     "id": "l3",
+     "label": "Book Club: Old-fashioned explorers",
+     "lesson": "adv4",
+     "desc": "say what an adventure story is • read a story about explorers • tell the story in my own words."
+    },
+    {
+     "id": "l3t0",
+     "label": "adventure story",
+     "lesson": "adv4",
+     "desc": "قِصَّةُ مُغامَرَةٍ."
+    },
+    {
+     "id": "l4",
+     "label": "Places and the Past perfect",
+     "lesson": "adv5",
+     "desc": "use north, south, east, west, sunrise, sunset and other place words • use the Past perfect with had + past participle • say what happened first in a story."
+    },
+    {
+     "id": "l4t0",
+     "label": "Past perfect",
+     "lesson": "adv5",
+     "desc": "الْماضي التّامُّ (had + التَّصْريفِ الثّالِثِ): لِحَدَثٍ وَقَعَ قَبْلَ حَدَثٍ آخَرَ في الْماضي."
+    },
+    {
+     "id": "l5",
+     "label": "Unusual sports around the world",
+     "lesson": "adv6",
+     "desc": "read about unusual sports • find things that are the same and different • plan a poster about a sport."
+    },
+    {
+     "id": "l6",
+     "label": "English in action: What do you prefer?",
+     "lesson": "adv7",
+     "desc": "ask what someone prefers • say what I prefer with I’d rather and I’d prefer • act out a dialogue about choosing activities."
+    },
+    {
+     "id": "l6t0",
+     "label": "I'd rather / I'd prefer",
+     "lesson": "adv7",
+     "desc": "أُفَضِّلُ: لِلتَّعْبيرِ عَنِ التَّفْضيلِ."
+    },
+    {
+     "id": "l7",
+     "label": "Brochures and adverts",
+     "lesson": "adv8",
+     "desc": "read a brochure and say why it was written • know that brochures use positive words to sell things • choose the best holiday for a person."
+    },
+    {
+     "id": "l8",
+     "label": "Writing a brochure",
+     "lesson": "adv9",
+     "desc": "say how a brochure is organised • use strong adjectives like excellent, brilliant and terrible • write a brochure about an extreme sport."
+    },
+    {
+     "id": "l8t0",
+     "label": "brochure",
+     "lesson": "adv9",
+     "desc": "مَطْوِيَّةٌ دِعائِيَّةٌ، نَسْتَخْدِمُ فيها صِفاتٍ قَوِيَّةً مِثْلَ excellent وَbrilliant."
+    },
+    {
+     "id": "l9",
+     "label": "Your page and exam practice",
+     "lesson": "adv10",
+     "desc": "read comments about the unit • listen for the answer to a question • explain my answer when I compare things."
+    },
+    {
+     "id": "l10",
+     "label": "Graded reader: A Sandboarding Adventure",
+     "lesson": "reader3",
+     "desc": "read a story about sandboarding • use reflexive pronouns in a story • retell the story."
+    },
+    {
+     "id": "l11",
+     "label": "Graded reader: A Rock Climbing Adventure",
+     "lesson": "reader4",
+     "desc": "read a story about rock climbing • use must, should and reflexive pronouns in a story • say what I would do in the story."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "l2",
+     "to": "l2t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    },
+    {
+     "from": "l3",
+     "to": "l3t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l4",
+     "label": "lesson"
+    },
+    {
+     "from": "l4",
+     "to": "l4t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l5",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l6",
+     "label": "lesson"
+    },
+    {
+     "from": "l6",
+     "to": "l6t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l7",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l8",
+     "label": "lesson"
+    },
+    {
+     "from": "l8",
+     "to": "l8t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l9",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l10",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l11",
+     "label": "lesson"
+    }
+   ]
+  },
+  "3": {
+   "title": "Unit 3 · Spend or save?",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Unit 3 · Spend or save?",
+     "main": true,
+     "desc": "This unit has 12 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Shopping words",
+     "lesson": "shop1",
+     "desc": "name things and people in a shop • understand what four children think about shopping • say if I am better at saving or spending."
+    },
+    {
+     "id": "l0t0",
+     "label": "shopping words",
+     "lesson": "shop1",
+     "desc": "كَلِماتُ التَّسَوُّقِ: on sale في التَّخْفيضاتِ، queue طابورٌ، till صُنْدوقُ الدَّفْعِ، receipt إيصالٌ."
+    },
+    {
+     "id": "l1",
+     "label": "Online shopping or shops?",
+     "lesson": "shop2",
+     "desc": "understand a dialogue about shopping • use No chance!, I’m only kidding! and That’s true • say if I prefer online shopping or shops."
+    },
+    {
+     "id": "l2",
+     "label": "Zero and first conditionals",
+     "lesson": "shop3",
+     "desc": "use the zero conditional for things that are always true • use the first conditional for possible future situations • understand a talk about buying local food."
+    },
+    {
+     "id": "l3",
+     "label": "Book Club: “If you could...” (a poem)",
+     "lesson": "shop4",
+     "desc": "say what a poem is and what rhyme means • say what the speaker in the poem would like to do • ask and answer “Would you like to...?”."
+    },
+    {
+     "id": "l3t0",
+     "label": "rhyme",
+     "lesson": "shop4",
+     "desc": "الْقافِيَةُ: تَشابُهُ الصَّوْتِ في أَواخِرِ الْأَسْطُرِ الشِّعْرِيَّةِ."
+    },
+    {
+     "id": "l4",
+     "label": "Imaginary situations: the second conditional",
+     "lesson": "shop5",
+     "desc": "use words for imaginary situations • use the second conditional with if + Past simple and would • make a sentence chain with the second conditional."
+    },
+    {
+     "id": "l4t0",
+     "label": "second conditional",
+     "lesson": "shop5",
+     "desc": "الْجُمْلَةُ الشَّرْطِيَّةُ الثّانِيَةُ (if + Past simple, would): لِلْمَواقِفِ الْخَيالِيَّةِ."
+    },
+    {
+     "id": "l5",
+     "label": "Interesting markets",
+     "lesson": "shop6",
+     "desc": "read about interesting markets • say what you can buy and do in each market • plan a tourist leaflet."
+    },
+    {
+     "id": "l6",
+     "label": "English in action: Making a complaint",
+     "lesson": "shop7",
+     "desc": "make a complaint in a shop • ask for a refund or to exchange something • say would quickly in the second conditional."
+    },
+    {
+     "id": "l6t0",
+     "label": "complaint / refund",
+     "lesson": "shop7",
+     "desc": "شَكْوى / اسْتِرْدادُ الْمَبْلَغِ."
+    },
+    {
+     "id": "l7",
+     "label": "Reading emails",
+     "lesson": "shop8",
+     "desc": "use the subject box to choose which email to read first • answer questions about two emails • say how someone felt and why."
+    },
+    {
+     "id": "l7t0",
+     "label": "subject box",
+     "lesson": "shop8",
+     "desc": "خانَةُ الْمَوْضوعِ في الْبَريدِ الْإِلِكْتْرونِيِّ."
+    },
+    {
+     "id": "l8",
+     "label": "Writing an informal email",
+     "lesson": "shop9",
+     "desc": "say how to start and finish an informal email • use the subject box correctly • use unless to mean if ... not."
+    },
+    {
+     "id": "l8t0",
+     "label": "informal email",
+     "lesson": "shop9",
+     "desc": "بَريدٌ إِلِكْتْرونِيٌّ غَيْرُ رَسْمِيٍّ، نَكْتُبُهُ لِلْأَصْدِقاءِ."
+    },
+    {
+     "id": "l9",
+     "label": "Your page and exam practice",
+     "lesson": "shop10",
+     "desc": "read comments about the unit • choose the sentence that fits a gap in a text • listen for the answer to a question about shopping and wishes."
+    },
+    {
+     "id": "l10",
+     "label": "Graded reader: A Surprise at the Bookshop",
+     "lesson": "reader5",
+     "desc": "read a story about a bookshop • use first and second conditionals in a story • retell the story."
+    },
+    {
+     "id": "l11",
+     "label": "Graded reader: The School Trip",
+     "lesson": "reader6",
+     "desc": "read a story about a school trip • use the second conditional in a story • retell the story."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "l0",
+     "to": "l0t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l2",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l3",
+     "label": "lesson"
+    },
+    {
+     "from": "l3",
+     "to": "l3t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l4",
+     "label": "lesson"
+    },
+    {
+     "from": "l4",
+     "to": "l4t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l5",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l6",
+     "label": "lesson"
+    },
+    {
+     "from": "l6",
+     "to": "l6t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l7",
+     "label": "lesson"
+    },
+    {
+     "from": "l7",
+     "to": "l7t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l8",
+     "label": "lesson"
+    },
+    {
+     "from": "l8",
+     "to": "l8t0",
+     "label": "key language"
+    },
+    {
+     "from": "u",
+     "to": "l9",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l10",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l11",
+     "label": "lesson"
+    }
+   ]
+  },
+  "4": {
+   "title": "WOW! Learning Club 1",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "WOW! Learning Club 1",
+     "main": true,
+     "desc": "This unit has 2 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Language booster: polar bears, big numbers, …",
+     "lesson": "club1",
+     "desc": "read an article with facts about polar bears • say numbers over 100 • use by myself and by yourself."
+    },
+    {
+     "id": "l1",
+     "label": "Think like a scientist: giving an explanation",
+     "lesson": "club2",
+     "desc": "plan an explanation with causes, effects and arrows • use cause, because and because of • explain why rainforests are in danger."
+    },
+    {
+     "id": "l1t0",
+     "label": "cause / effect",
+     "lesson": "club2",
+     "desc": "السَّبَبُ / النَّتيجَةُ. نَسْتَخْدِمُ because وَbecause of."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    },
+    {
+     "from": "u",
+     "to": "l1",
+     "label": "lesson"
+    },
+    {
+     "from": "l1",
+     "to": "l1t0",
+     "label": "key language"
+    }
+   ]
+  },
+  "5": {
+   "title": "Fun corners",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Fun corners",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Fun corners",
+     "lesson": "fun",
+     "desc": "play language games about the environment, sports and shopping • use reported speech, the Past perfect and conditionals • practise with a partner."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  },
+  "6": {
+   "title": "Reference",
+   "nodes": [
+    {
+     "id": "u",
+     "label": "Reference",
+     "main": true,
+     "desc": "This unit has 1 lessons."
+    },
+    {
+     "id": "l0",
+     "label": "Grammar and writing reference",
+     "lesson": "gramref",
+     "desc": "review modal verbs, conditionals, reported speech, reflexive pronouns and the Past perfect • remember how to write a report, a brochure and an informal email • use phrases for advice, preferences and complaints."
+    }
+   ],
+   "edges": [
+    {
+     "from": "u",
+     "to": "l0",
+     "label": "lesson"
+    }
+   ]
+  }
+ }
+}

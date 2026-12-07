@@ -1,0 +1,92 @@
+{
+ "subject": "english",
+ "grade": 7,
+ "title": "Glossary · مُعْجَمُ مُصْطَلَحاتِ اللُّغَةِ الْإِنْجِليزِيَّةِ",
+ "terms": [
+  {
+   "term": "entertainment jobs",
+   "def": "مِهَنُ التَّرْفيهِ: presenter مُذيعٌ، comedian مُمَثِّلٌ هَزْلِيٌّ، clown مُهَرِّجٌ، puppeteer مُحَرِّكُ الدُّمى.",
+   "lesson": "ent1"
+  },
+  {
+   "term": "since / for",
+   "def": "مُنْذُ (نُقْطَةٍ زَمَنِيَّةٍ) / لِمُدَّةِ: تُسْتَخْدَمانِ مَعَ Present perfect.",
+   "lesson": "ent2"
+  },
+  {
+   "term": "How long ...?",
+   "def": "مُنْذُ مَتى ...؟",
+   "lesson": "ent2"
+  },
+  {
+   "term": "places of entertainment",
+   "def": "أَماكِنُ التَّرْفيهِ: aquarium حَوْضُ الْأَسْماكِ، science museum مُتْحَفُ الْعُلومِ، art gallery مَعْرِضُ الْفُنونِ.",
+   "lesson": "ent3"
+  },
+  {
+   "term": "advert",
+   "def": "إِعْلانٌ، وَفيهِ: logo شِعارٌ، slogan عِبارَةٌ دِعائِيَّةٌ، special offer عَرْضٌ خاصٌّ.",
+   "lesson": "ent5"
+  },
+  {
+   "term": "animal body parts",
+   "def": "أَجْزاءُ جِسْمِ الْحَيَوانِ: claws مَخالِبُ، whiskers شَوارِبُ، beak مِنْقارٌ، scales حَراشِفُ، hump سَنامٌ.",
+   "lesson": "ani1"
+  },
+  {
+   "term": "may / might / could",
+   "def": "رُبَّما: لِلتَّعْبيرِ عَنِ الِاحْتِمالِ.",
+   "lesson": "ani2"
+  },
+  {
+   "term": "must / can't",
+   "def": "لا بُدَّ أَنَّ / لا يُمْكِنُ أَنَّ: لِلِاسْتِنْتاجِ الْمُؤَكَّدِ.",
+   "lesson": "ani2"
+  },
+  {
+   "term": "folk tale",
+   "def": "حِكايَةٌ شَعْبِيَّةٌ.",
+   "lesson": "ani3"
+  },
+  {
+   "term": "animal verbs",
+   "def": "أَفْعالُ الْحَيَواناتِ: bite يَعَضُّ، sting يَلْدَغُ، dig يَحْفِرُ، roar يَزْأَرُ، lay eggs يَبيضُ.",
+   "lesson": "ani3"
+  },
+  {
+   "term": "fact file",
+   "def": "بِطاقَةُ مَعْلوماتٍ.",
+   "lesson": "ani5"
+  },
+  {
+   "term": "travel items",
+   "def": "أَغْراضُ السَّفَرِ: suitcase حَقيبَةُ سَفَرٍ، passport جَوازُ سَفَرٍ، guidebook كِتابُ دَليلٍ، raincoat مِعْطَفُ مَطَرٍ.",
+   "lesson": "trav1"
+  },
+  {
+   "term": "going to / will",
+   "def": "going to لِلْخُطَطِ الْمُسْبَقَةِ، وَwill لِلْقَراراتِ السَّريعَةِ.",
+   "lesson": "trav2"
+  },
+  {
+   "term": "science fiction",
+   "def": "الْخَيالُ الْعِلْمِيُّ.",
+   "lesson": "trav3"
+  },
+  {
+   "term": "catch a bus / get on",
+   "def": "يَلْحَقُ بِالْحافِلَةِ / يَصْعَدُ.",
+   "lesson": "trav3"
+  },
+  {
+   "term": "formal email",
+   "def": "بَريدٌ إِلِكْتْرونِيٌّ رَسْمِيٌّ، يَبْدَأُ بِـ Dear ... وَيَنْتَهي بِـ Yours, ...",
+   "lesson": "trav5"
+  },
+  {
+   "term": "Carroll diagram",
+   "def": "مُخَطَّطُ كارول: جَدْوَلٌ لِتَصْنيفِ الْأَشْياءِ.",
+   "lesson": "club2"
+  }
+ ]
+}

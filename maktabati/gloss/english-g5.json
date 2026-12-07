@@ -1,0 +1,97 @@
+{
+ "subject": "english",
+ "grade": 5,
+ "title": "Glossary · مُعْجَمُ مُصْطَلَحاتِ اللُّغَةِ الْإِنْجِليزِيَّةِ",
+ "terms": [
+  {
+   "term": "before / after",
+   "def": "قَبْلَ / بَعْدَ: لِلْحَديثِ عَنْ تَرْتيبِ الْأَعْمالِ الْيَوْمِيَّةِ.",
+   "lesson": "welcome"
+  },
+  {
+   "term": "curly / straight hair",
+   "def": "شَعْرٌ مُجَعَّدٌ / شَعْرٌ أَمْلَسُ.",
+   "lesson": "welcome"
+  },
+  {
+   "term": "personality adjectives",
+   "def": "صِفاتُ الشَّخْصِيَّةِ: shy خَجولٌ، confident واثِقٌ، lazy كَسولٌ، hard-working مُجْتَهِدٌ، kind لَطيفٌ، polite مُهَذَّبٌ.",
+   "lesson": "talent1"
+  },
+  {
+   "term": "comparatives and superlatives",
+   "def": "صِيَغُ الْمُقارَنَةِ وَالتَّفْضيلِ، مِثْلُ: taller أَطْوَلُ، the tallest الْأَطْوَلُ.",
+   "lesson": "talent1"
+  },
+  {
+   "term": "good at",
+   "def": "ماهِرٌ في، وَيَأْتي بَعْدَها فِعْلٌ يَنْتَهي بِـ -ing، مِثْلُ: I'm good at baking.",
+   "lesson": "talent2"
+  },
+  {
+   "term": "good manners",
+   "def": "الْآدابُ الْحَسَنَةُ.",
+   "lesson": "talent2"
+  },
+  {
+   "term": "What is he like?",
+   "def": "ما صِفاتُهُ؟ (سُؤالٌ عَنِ الشَّخْصِيَّةِ).",
+   "lesson": "talent3"
+  },
+  {
+   "term": "technology",
+   "def": "التِّقْنِيَةُ: keyboard لَوْحَةُ الْمَفاتيحِ، tablet حاسوبٌ لَوْحِيٌّ، mobile phone هاتِفٌ نَقّالٌ، letter رِسالَةٌ.",
+   "lesson": "then1"
+  },
+  {
+   "term": "past simple",
+   "def": "الْماضي الْبَسيطُ: لِلْحَديثِ عَمّا حَدَثَ في الْماضي.",
+   "lesson": "then1"
+  },
+  {
+   "term": "could / couldn't",
+   "def": "اسْتَطاعَ / لَمْ يَسْتَطِعْ (في الْماضي).",
+   "lesson": "then2"
+  },
+  {
+   "term": "museum",
+   "def": "مُتْحَفٌ.",
+   "lesson": "then2"
+  },
+  {
+   "term": "space",
+   "def": "الْفَضاءُ: planet كَوْكَبٌ، star نَجْمٌ، comet مُذَنَّبٌ، rocket صاروخٌ، satellite قَمَرٌ صِناعِيٌّ، telescope تِلِسْكوبٌ.",
+   "lesson": "space1"
+  },
+  {
+   "term": "will / won't",
+   "def": "سَوْفَ / لَنْ: لِلْحَديثِ عَنِ الْمُسْتَقْبَلِ.",
+   "lesson": "space1"
+  },
+  {
+   "term": "frankincense",
+   "def": "اللُّبانُ.",
+   "lesson": "space2"
+  },
+  {
+   "term": "shops",
+   "def": "الْمَحَلّاتُ: butcher's مَلْحَمَةٌ، greengrocer's مَحَلُّ الْخَضْراواتِ، pharmacy صَيْدَلِيَّةٌ، jeweller's مَحَلُّ الْمُجَوْهَراتِ.",
+   "lesson": "shops1"
+  },
+  {
+   "term": "who / which",
+   "def": "الَّذي: who لِلْأَشْخاصِ، وَwhich لِلْأَشْياءِ.",
+   "lesson": "shops1"
+  },
+  {
+   "term": "save / spend",
+   "def": "يَدَّخِرُ / يُنْفِقُ.",
+   "lesson": "shops2"
+  },
+  {
+   "term": "have to",
+   "def": "يَجِبُ أَنْ.",
+   "lesson": "shops2"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "subject": "english",
+ "grade": 6,
+ "title": "Glossary · مُعْجَمُ مُصْطَلَحاتِ اللُّغَةِ الْإِنْجِليزِيَّةِ",
+ "terms": [
+  {
+   "term": "adjectives",
+   "def": "صِفاتٌ لِوَصْفِ النّاسِ: energetic نَشيطٌ، brave شُجاعٌ، clever ذَكِيٌّ، chatty كَثيرُ الْكَلامِ.",
+   "lesson": "welcome"
+  },
+  {
+   "term": "go / play / do",
+   "def": "أَفْعالٌ مَعَ الرِّياضاتِ: go swimming، play volleyball، do karate.",
+   "lesson": "free1"
+  },
+  {
+   "term": "Present simple / Present continuous",
+   "def": "الْمُضارِعُ الْبَسيطُ لِلْعاداتِ، وَالْمُضارِعُ الْمُسْتَمِرُّ لِما يَحْدُثُ الْآنَ.",
+   "lesson": "free1"
+  },
+  {
+   "term": "state verbs",
+   "def": "أَفْعالُ الْحالَةِ: like يُحِبُّ، love يَعْشَقُ، hate يَكْرَهُ، prefer يُفَضِّلُ، وَيَأْتي بَعْدَها فِعْلٌ بِـ -ing.",
+   "lesson": "free2"
+  },
+  {
+   "term": "suggestion",
+   "def": "اقْتِراحٌ، مِثْلُ: Let's ... / How about ...?",
+   "lesson": "free3"
+  },
+  {
+   "term": "devices",
+   "def": "الْأَجْهِزَةُ: laptop حاسوبٌ مَحْمولٌ، headphones سَمّاعاتٌ، speaker مُكَبِّرُ صَوْتٍ، smartphone هاتِفٌ ذَكِيٌّ.",
+   "lesson": "tech1"
+  },
+  {
+   "term": "had to / didn't have to",
+   "def": "كانَ يَجِبُ / لَمْ يَكُنْ يَجِبُ (في الْماضي).",
+   "lesson": "tech1"
+  },
+  {
+   "term": "upload / download",
+   "def": "يَرْفَعُ مِلَفًّا / يُنَزِّلُ مِلَفًّا.",
+   "lesson": "tech2"
+  },
+  {
+   "term": "go online",
+   "def": "يَتَّصِلُ بِالْإِنْتَرْنِتِ.",
+   "lesson": "tech2"
+  },
+  {
+   "term": "places",
+   "def": "الْأَماكِنُ: castle قَلْعَةٌ، harbour ميناءٌ، stadium مَلْعَبٌ، tower بُرْجٌ، skyscraper ناطِحَةُ سَحابٍ، factory مَصْنَعٌ.",
+   "lesson": "places1"
+  },
+  {
+   "term": "relative pronouns",
+   "def": "ضَمائِرُ الْوَصْلِ: who لِلْأَشْخاصِ، which لِلْأَشْياءِ، where لِلْمَكانِ، when لِلزَّمانِ.",
+   "lesson": "places1"
+  },
+  {
+   "term": "parts of a building",
+   "def": "أَجْزاءُ الْمَبْنى: ceiling سَقْفٌ داخِلِيٌّ، floor أَرْضِيَّةٌ، roof سَطْحٌ، corridor مَمَرٌّ، stairs دَرَجٌ، lift مِصْعَدٌ.",
+   "lesson": "places2"
+  },
+  {
+   "term": "directions",
+   "def": "الِاتِّجاهاتُ: turn left اتَّجِهْ يَسارًا، turn right اتَّجِهْ يَمينًا، go straight on امْشِ إِلى الْأَمامِ.",
+   "lesson": "places3"
+  },
+  {
+   "term": "ancient",
+   "def": "قَديمٌ جِدًّا، مِثْلُ: ancient cities.",
+   "lesson": "places3"
+  },
+  {
+   "term": "classify",
+   "def": "يُصَنِّفُ: يَضَعُ الْأَشْياءَ في مَجْموعاتٍ.",
+   "lesson": "club2"
+  },
+  {
+   "term": "tree diagram",
+   "def": "مُخَطَّطٌ شَجَرِيٌّ.",
+   "lesson": "club2"
+  }
+ ]
+}

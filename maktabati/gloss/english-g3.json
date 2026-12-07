@@ -1,0 +1,182 @@
+{
+ "subject": "english",
+ "grade": 3,
+ "title": "Glossary · مُعْجَمُ مُصْطَلَحاتِ اللُّغَةِ الْإِنْجِليزِيَّةِ",
+ "terms": [
+  {
+   "term": "classroom language",
+   "def": "لُغَةُ الصَّفِّ، مِثْلُ: Put up your hand اِرْفَعْ يَدَكَ، Take out your pencil أَخْرِجْ قَلَمَكَ.",
+   "lesson": "hello"
+  },
+  {
+   "term": "How do you spell ...?",
+   "def": "كَيْفَ تَتَهَجّى ...؟",
+   "lesson": "abc"
+  },
+  {
+   "term": "this / that",
+   "def": "هَذا (لِلْقَريبِ) / ذَلِكَ (لِلْبَعيدِ).",
+   "lesson": "thisthat"
+  },
+  {
+   "term": "these / those",
+   "def": "هَؤُلاءِ (لِلْقَريبِ) / أولَئِكَ (لِلْبَعيدِ)، لِلْجَمْعِ.",
+   "lesson": "thisthat"
+  },
+  {
+   "term": "How many?",
+   "def": "كَمْ عَدَدُ ...؟",
+   "lesson": "numbers"
+  },
+  {
+   "term": "daily routines",
+   "def": "الْأَعْمالُ الْيَوْمِيَّةُ: get up يَسْتَيْقِظُ، pray يُصَلّي، have breakfast يُفْطِرُ، go to school يَذْهَبُ إِلى الْمَدْرَسَةِ.",
+   "lesson": "day1"
+  },
+  {
+   "term": "times of the day",
+   "def": "أَوْقاتُ الْيَوْمِ: morning الصَّباحُ، afternoon بَعْدَ الظُّهْرِ، evening الْمَساءُ، night اللَّيْلُ.",
+   "lesson": "day3"
+  },
+  {
+   "term": "o'clock / half past",
+   "def": "السّاعَةُ تَمامًا / وَالنِّصْفُ.",
+   "lesson": "day5"
+  },
+  {
+   "term": "quarter past / quarter to",
+   "def": "وَالرُّبْعُ / إِلّا رُبْعًا.",
+   "lesson": "day5"
+  },
+  {
+   "term": "wh / ph",
+   "def": "صَوْتانِ: wh كَما في whale حوتٌ، وَph كَما في phone هاتِفٌ.",
+   "lesson": "day6"
+  },
+  {
+   "term": "clothes",
+   "def": "الْمَلابِسُ: coat مِعْطَفٌ، jumper كَنْزَةٌ، trainers حِذاءٌ رِياضِيٌّ، pyjamas مَلابِسُ النَّوْمِ.",
+   "lesson": "dress1"
+  },
+  {
+   "term": "They're wearing ...",
+   "def": "هُمْ يَلْبَسونَ ...",
+   "lesson": "dress1"
+  },
+  {
+   "term": "our / your / their",
+   "def": "لَنا / لَكُمْ / لَهُمْ: كَلِماتٌ تَدُلُّ عَلى الْمِلْكِيَّةِ.",
+   "lesson": "dress3"
+  },
+  {
+   "term": "glasses / keys",
+   "def": "نَظّارَةٌ / مَفاتيحُ.",
+   "lesson": "dress3"
+  },
+  {
+   "term": "How much is this ...?",
+   "def": "كَمْ سِعْرُ هَذا ...؟",
+   "lesson": "dress5"
+  },
+  {
+   "term": "Here you are",
+   "def": "تَفَضَّلْ.",
+   "lesson": "dress5"
+  },
+  {
+   "term": "ear / ure",
+   "def": "صَوْتانِ: ear كَما في hear يَسْمَعُ، وَure كَما في picture صورَةٌ.",
+   "lesson": "dress6"
+  },
+  {
+   "term": "tens",
+   "def": "الْعَشَراتُ: twenty ٢٠، thirty ٣٠، ... one hundred ١٠٠.",
+   "lesson": "club1"
+  },
+  {
+   "term": "millimetre / centimetre / metre",
+   "def": "مِلّيمِتْرٌ / سَنْتيمِتْرٌ / مِتْرٌ: وَحَداتٌ لِقِياسِ الطّولِ.",
+   "lesson": "club2"
+  },
+  {
+   "term": "How long / wide is it?",
+   "def": "كَمْ طولُهُ / عَرْضُهُ؟",
+   "lesson": "club2"
+  },
+  {
+   "term": "hobbies",
+   "def": "الْهِواياتُ: watch TV يُشاهِدُ التِّلْفازَ، read books يَقْرَأُ الْكُتُبَ، ride a bike يَرْكَبُ الدَّرّاجَةَ.",
+   "lesson": "hob1"
+  },
+  {
+   "term": "He plays / He doesn't play",
+   "def": "هُوَ يَلْعَبُ / هُوَ لا يَلْعَبُ.",
+   "lesson": "hob1"
+  },
+  {
+   "term": "days of the week",
+   "def": "أَيّامُ الْأُسْبوعِ: Sunday الْأَحَدُ، Monday الِاثْنَيْنُ، Tuesday الثُّلاثاءُ، Wednesday الْأَرْبِعاءُ، Thursday الْخَميسُ، Friday الْجُمُعَةُ، Saturday السَّبْتُ.",
+   "lesson": "hob3"
+  },
+  {
+   "term": "camel racing / dhow racing",
+   "def": "سِباقُ الْهِجْنِ / سِباقُ السُّفُنِ الشِّراعِيَّةِ: رِياضَتانِ تَقْليدِيَّتانِ في عُمانَ.",
+   "lesson": "hob4"
+  },
+  {
+   "term": "always / often / never",
+   "def": "دائِمًا / غالِبًا / أَبَدًا.",
+   "lesson": "hob5"
+  },
+  {
+   "term": "magic e",
+   "def": "حَرْفُ e في آخِرِ الْكَلِمَةِ يُغَيِّرُ صَوْتَ الْحَرْفِ الْمُتَحَرِّكِ قَبْلَهُ، مِثْلُ: cake، bike.",
+   "lesson": "hob6"
+  },
+  {
+   "term": "jobs",
+   "def": "الْمِهَنُ: doctor طَبيبٌ، nurse مُمَرِّضٌ، builder بَنّاءٌ، pilot طَيّارٌ، chef طَبّاخٌ، firefighter إِطْفائِيٌّ.",
+   "lesson": "job1"
+  },
+  {
+   "term": "I want to be a ...",
+   "def": "أُريدُ أَنْ أَكونَ ...",
+   "lesson": "job1"
+  },
+  {
+   "term": "transport",
+   "def": "وَسائِلُ النَّقْلِ: bus حافِلَةٌ، boat قارِبٌ، train قِطارٌ، motorbike دَرّاجَةٌ نارِيَّةٌ، underground قِطارُ الْأَنْفاقِ.",
+   "lesson": "job3"
+  },
+  {
+   "term": "by bus",
+   "def": "بِالْحافِلَةِ: He goes to work by bus.",
+   "lesson": "job3"
+  },
+  {
+   "term": "phone number",
+   "def": "رَقْمُ الْهاتِفِ.",
+   "lesson": "job5"
+  },
+  {
+   "term": "ea",
+   "def": "حَرْفانِ لَهُما صَوْتانِ: كَما في read يَقْرَأُ، وَكَما في bread خُبْزٌ.",
+   "lesson": "job6"
+  },
+  {
+   "term": "seasons",
+   "def": "الْفُصولُ: winter الشِّتاءُ، spring الرَّبيعُ، summer الصَّيْفُ، autumn الْخَريفُ.",
+   "lesson": "club3"
+  },
+  {
+   "term": "months",
+   "def": "الشُّهورُ: January، February، March ... December.",
+   "lesson": "club4"
+  },
+  {
+   "term": "When is your birthday?",
+   "def": "مَتى عيدُ ميلادِكَ؟ وَالْجَوابُ: It's in June.",
+   "lesson": "club4"
+  }
+ ]
+}
